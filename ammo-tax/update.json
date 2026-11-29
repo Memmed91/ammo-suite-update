@@ -1,17 +1,13 @@
 {
-  "version": "31.16.30",
-  "asar": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.16.30/app.asar",
-  "asarSha256": "1bf67fed602a18292045dc8b515b93bde3f70925f179709e8bcde48e1c0e342d",
+  "version": "31.16.31",
+  "asar": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.16.31/app.asar",
+  "asarSha256": "47d02fe2ac4a1ab58cc4e9c939b6639391d1e6d80b4ee3e71e392cc6eda3167e",
   "notes": [
-    "AMMO TAX 31.16.30",
-    "- ƏDV Əvəzləşməsi — əvəzləşmə hüququ: ƏDV depozit hesabından TOPLU ödənişlər (təyinatda qaimə seriya-nömrəsi yazılmayan və ya yalnız bir qaimə göstərilən) artıq itmir. Ödəniş həmin təchizatçının qaimələrinə tarixə görə KÖHNƏDƏN YENİYƏ bölünür — məbləğ qurtarana qədər hüquq var, ondan sonrakı qaimələrdə yoxdur.",
-    "- Təyinatda göstərilən qaimə əvvəlcə dəqiq bağlanır, qalan hissə köhnədən yeniyə gedir (əvvəl qalan hissə «bağlanmayan ödəniş» düşürdü və digər qaimələr «hüquq yoxdur» çıxırdı).",
-    "- Təyinatdakı nömrə başqa təchizatçının qaiməsinə uyğun gəlirsə nəzərə alınmır.",
-    "- Eyni qayda satış tərəfində (öhdəlik — depozitə daxil olan ƏDV) və İlkin auditdə.",
-    "- Qaimə kartında və Excel-də: «köhnədən yeniyə» və «avans» işarələri; hüququn yarandığı ay."
+    "AMMO TAX 31.16.31",
+    "- Açıq səhifələr: hər bölmə (ƏDV Əvəzləşməsinin nəticəsi, Sürücü gəliri, Əmək haqqı, Gömrük səhifələri və s.) öz pəncərəsində arxa planda qalır — başqa bölməyə keçib qayıdanda nəticə, yazılanlar və vəziyyət itmir, yenidən yüklənmir. Yuxarı zolaqda açıq səhifələr görünür: basanda dərhal qayıdır, ✕ ilə bağlanır (orta düymə ilə də). Hesabdan çıxanda hamısı bağlanır.",
+    "- AMMO Vergi Masası: ƏDV Əvəzləşməsi, İlkin audit, Bəyannamələr və ƏDV analizi panellərində «↺ Son nəticəni aç» — yenidən hesablamadan.",
+    "- Ctrl + siçanın təkəri: böyüt / kiçilt (həm AMMO TAX panellərində, həm e-taxes, e.customs, ƏMAS-da); Ctrl + / Ctrl − / Ctrl 0 (100%). Seçilən ölçü yadda qalır."
   ],
   "date": "2026-11-29",
-  "page": "https://github.com/Memmed91/ammo-suite-update/releases",
-  "setup": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.16.30/AMMO-TAX-Setup-31.16.30.exe",
-  "sha256": "ee21d81cea84768ca673b7cbafe29307c72c5ae754b3be0cb1dd60c9c233abc8"
+  "page": "https://github.com/Memmed91/ammo-suite-update/releases"
 }
