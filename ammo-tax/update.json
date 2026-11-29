@@ -1,15 +1,11 @@
 {
-  "version": "31.16.27",
-  "asar": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.16.27/app.asar",
-  "asarSha256": "f2c79eeb40ba38ca1b8d7ef96dd48b2ffb238dd5d6698b8d814100bb139c2479",
+  "version": "31.16.28",
+  "asar": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.16.28/app.asar",
+  "asarSha256": "e9725e2d287b262d025ba4a9cee2f806bb22ae51507a93ca854ddd2ad876495a",
   "notes": [
-    "AMMO TAX 31.16.27",
-    "- Yeni: «ASAN Doldur» — sol menyuda Mal Hərəkəti PRO-nun altında. Basanda sağ yuxarıda pəncərə açılır: şirkəti ad / VÖEN / nömrə ilə axtar, bas — ASAN nömrə və İstifadəçi ID giriş formasına yazılır (e-taxes, e.customs, ƏMAS — birbaşa; Chrome/Edge — bank, məhkəmə və s. saytlarda son açıq brauzer pəncərəsinə).",
-    "- Ctrl+Alt+A — Chrome-un içindən də ASAN Doldur pəncərəsini açır.",
-    "- PIN1/PIN2/PUK heç vaxt yazılmır."
+    "AMMO TAX 31.16.28",
+    "- ASAN Doldur: menyudakı düyməyə basanda açıq portal (e-taxes / e.customs / ƏMAS) artıq gizlənmir — pəncərə onun üstündə açılır və giriş formasını avtomatik tanıyır."
   ],
   "date": "2026-11-29",
-  "page": "https://github.com/Memmed91/ammo-suite-update/releases",
-  "setup": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.16.27/AMMO-TAX-Setup-31.16.27.exe",
-  "sha256": "bd67995357d1d5566117b2dd47659ee027fb2e4554104e7ddd1e1b7e07ba9906"
+  "page": "https://github.com/Memmed91/ammo-suite-update/releases"
 }
