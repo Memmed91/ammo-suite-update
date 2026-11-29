@@ -9,5 +9,7 @@
     "- Pəncərə açıq qalarkən portalda səhifə dəyişsə, hədəf avtomatik yenidən yoxlanır."
   ],
   "date": "2026-11-29",
-  "page": "https://github.com/Memmed91/ammo-suite-update/releases"
+  "page": "https://github.com/Memmed91/ammo-suite-update/releases",
+  "setup": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.16.29/AMMO-TAX-Setup-31.16.29.exe",
+  "sha256": "102b47c8ab8419406990463627360c497a792f92a229df608277d53a64d84d3e"
 }
