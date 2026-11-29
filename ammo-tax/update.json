@@ -1,13 +1,13 @@
 {
-  "version": "31.16.28",
-  "asar": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.16.28/app.asar",
-  "asarSha256": "e9725e2d287b262d025ba4a9cee2f806bb22ae51507a93ca854ddd2ad876495a",
+  "version": "31.16.29",
+  "asar": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.16.29/app.asar",
+  "asarSha256": "5907467e8732746f90b6f478264a43a40293554bff1ed705f21ab8ee28fd02eb",
   "notes": [
-    "AMMO TAX 31.16.28",
-    "- ASAN Doldur: menyudakı düyməyə basanda açıq portal (e-taxes / e.customs / ƏMAS) artıq gizlənmir — pəncərə onun üstündə açılır və giriş formasını avtomatik tanıyır."
+    "AMMO TAX 31.16.29",
+    "- ASAN Doldur: operator prefiksi ayrıca seçilir — ƏMAS / mygov ID («Prefiks» siyahısı) və e.customs (050 siyahısı) formalarında prefiks (050, 051, 055, 070, 077, 099, 010, 060) avtomatik seçilir, nömrə xanasına yalnız qalan 7 rəqəm yazılır (əvvəl prefiks seçilmirdi və ya nömrəyə ikinci dəfə yazılırdı).",
+    "- Üstü başqa qatla örtülmüş (görünməyən) formaya yazılmır — yalnız ekranda görünən formaya.",
+    "- Pəncərə açıq qalarkən portalda səhifə dəyişsə, hədəf avtomatik yenidən yoxlanır."
   ],
   "date": "2026-11-29",
-  "page": "https://github.com/Memmed91/ammo-suite-update/releases",
-  "setup": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.16.28/AMMO-TAX-Setup-31.16.28.exe",
-  "sha256": "45649eb350dd8e6bec92fd69f550af08cdfe3e962dd0cfe65c82adae44a4f4e4"
+  "page": "https://github.com/Memmed91/ammo-suite-update/releases"
 }
