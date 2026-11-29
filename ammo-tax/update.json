@@ -11,5 +11,7 @@
     "- Qaimə kartında və Excel-də: «köhnədən yeniyə» və «avans» işarələri; hüququn yarandığı ay."
   ],
   "date": "2026-11-29",
-  "page": "https://github.com/Memmed91/ammo-suite-update/releases"
+  "page": "https://github.com/Memmed91/ammo-suite-update/releases",
+  "setup": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.16.30/AMMO-TAX-Setup-31.16.30.exe",
+  "sha256": "ee21d81cea84768ca673b7cbafe29307c72c5ae754b3be0cb1dd60c9c233abc8"
 }
