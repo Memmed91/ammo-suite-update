@@ -9,5 +9,7 @@
     "- Ctrl + siçanın təkəri: böyüt / kiçilt (həm AMMO TAX panellərində, həm e-taxes, e.customs, ƏMAS-da); Ctrl + / Ctrl − / Ctrl 0 (100%). Seçilən ölçü yadda qalır."
   ],
   "date": "2026-11-29",
-  "page": "https://github.com/Memmed91/ammo-suite-update/releases"
+  "page": "https://github.com/Memmed91/ammo-suite-update/releases",
+  "setup": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.16.31/AMMO-TAX-Setup-31.16.31.exe",
+  "sha256": "746eb897ee9f812e3187cab02b22d483e248d225e3858cda3dc8984a9d90e040"
 }
