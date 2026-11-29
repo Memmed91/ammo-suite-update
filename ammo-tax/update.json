@@ -1,15 +1,15 @@
 {
-  "version": "31.16.29",
-  "asar": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.16.29/app.asar",
-  "asarSha256": "5907467e8732746f90b6f478264a43a40293554bff1ed705f21ab8ee28fd02eb",
+  "version": "31.16.30",
+  "asar": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.16.30/app.asar",
+  "asarSha256": "1bf67fed602a18292045dc8b515b93bde3f70925f179709e8bcde48e1c0e342d",
   "notes": [
-    "AMMO TAX 31.16.29",
-    "- ASAN Doldur: operator prefiksi ayrıca seçilir — ƏMAS / mygov ID («Prefiks» siyahısı) və e.customs (050 siyahısı) formalarında prefiks (050, 051, 055, 070, 077, 099, 010, 060) avtomatik seçilir, nömrə xanasına yalnız qalan 7 rəqəm yazılır (əvvəl prefiks seçilmirdi və ya nömrəyə ikinci dəfə yazılırdı).",
-    "- Üstü başqa qatla örtülmüş (görünməyən) formaya yazılmır — yalnız ekranda görünən formaya.",
-    "- Pəncərə açıq qalarkən portalda səhifə dəyişsə, hədəf avtomatik yenidən yoxlanır."
+    "AMMO TAX 31.16.30",
+    "- ƏDV Əvəzləşməsi — əvəzləşmə hüququ: ƏDV depozit hesabından TOPLU ödənişlər (təyinatda qaimə seriya-nömrəsi yazılmayan və ya yalnız bir qaimə göstərilən) artıq itmir. Ödəniş həmin təchizatçının qaimələrinə tarixə görə KÖHNƏDƏN YENİYƏ bölünür — məbləğ qurtarana qədər hüquq var, ondan sonrakı qaimələrdə yoxdur.",
+    "- Təyinatda göstərilən qaimə əvvəlcə dəqiq bağlanır, qalan hissə köhnədən yeniyə gedir (əvvəl qalan hissə «bağlanmayan ödəniş» düşürdü və digər qaimələr «hüquq yoxdur» çıxırdı).",
+    "- Təyinatdakı nömrə başqa təchizatçının qaiməsinə uyğun gəlirsə nəzərə alınmır.",
+    "- Eyni qayda satış tərəfində (öhdəlik — depozitə daxil olan ƏDV) və İlkin auditdə.",
+    "- Qaimə kartında və Excel-də: «köhnədən yeniyə» və «avans» işarələri; hüququn yarandığı ay."
   ],
   "date": "2026-11-29",
-  "page": "https://github.com/Memmed91/ammo-suite-update/releases",
-  "setup": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.16.29/AMMO-TAX-Setup-31.16.29.exe",
-  "sha256": "102b47c8ab8419406990463627360c497a792f92a229df608277d53a64d84d3e"
+  "page": "https://github.com/Memmed91/ammo-suite-update/releases"
 }
