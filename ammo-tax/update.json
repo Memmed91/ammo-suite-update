@@ -7,5 +7,7 @@
     "- ASAN Doldur: menyudakı düyməyə basanda açıq portal (e-taxes / e.customs / ƏMAS) artıq gizlənmir — pəncərə onun üstündə açılır və giriş formasını avtomatik tanıyır."
   ],
   "date": "2026-11-29",
-  "page": "https://github.com/Memmed91/ammo-suite-update/releases"
+  "page": "https://github.com/Memmed91/ammo-suite-update/releases",
+  "setup": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.16.28/AMMO-TAX-Setup-31.16.28.exe",
+  "sha256": "45649eb350dd8e6bec92fd69f550af08cdfe3e962dd0cfe65c82adae44a4f4e4"
 }
