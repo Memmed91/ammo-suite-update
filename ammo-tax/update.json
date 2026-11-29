@@ -9,5 +9,7 @@
     "- PIN1/PIN2/PUK heç vaxt yazılmır."
   ],
   "date": "2026-11-29",
-  "page": "https://github.com/Memmed91/ammo-suite-update/releases"
+  "page": "https://github.com/Memmed91/ammo-suite-update/releases",
+  "setup": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.16.27/AMMO-TAX-Setup-31.16.27.exe",
+  "sha256": "bd67995357d1d5566117b2dd47659ee027fb2e4554104e7ddd1e1b7e07ba9906"
 }
