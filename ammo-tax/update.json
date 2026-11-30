@@ -11,5 +11,7 @@
     "- Bəyannamə siyahıları illər üzrə paralel."
   ],
   "date": "2026-11-30",
-  "page": "https://github.com/Memmed91/ammo-suite-update/releases"
+  "page": "https://github.com/Memmed91/ammo-suite-update/releases",
+  "setup": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.16.32/AMMO-TAX-Setup-31.16.32.exe",
+  "sha256": "e77c7f9c9df2120d8d6d4ae970c67517c491ef5533a785fcf46ad7538dc2c5a5"
 }
