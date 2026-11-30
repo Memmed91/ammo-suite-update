@@ -1,17 +1,13 @@
 {
-  "version": "31.16.32",
-  "asar": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.16.32/app.asar",
-  "asarSha256": "914d9770a43f6942fc286ad058542bba89e9c4a8aa1db9d4890736c8a31467c4",
+  "version": "31.16.33",
+  "asar": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.16.33/app.asar",
+  "asarSha256": "5177b76796947dcc877ae35ccaefc6cdbf2340c1dd8486d1aaebe8d74f2fdca8",
   "notes": [
-    "AMMO TAX 31.16.32",
-    "- ƏDV Əvəzləşməsi / İlkin audit — sürət və donma: ƏDV depozit hesabı artıq bütün dövr üçün bir böyük Excel kimi yox, il-il və BÜTÜN İLLƏR EYNİ ANDA yüklənir; hər il üçün vaxt həddi var (cavabın gövdəsi daxil), alınmasa portal JSON-u, yenə alınmasa rüblərə bölünür. Bağlı illər 7 gün yaddaşda qalır.",
-    "- Depozit hesabı hesablamanın ƏN ƏVVƏLİNDƏN, bəyannamələr və qaimələrlə paralel yüklənir (əvvəl ən sonda, ardıcıl idi). Status iki sətirdə: əsas addım + depozit (illər üzrə ✓).",
-    "- Excel oxuyucu: boş formatlı sütunlar sətirləri şişirtmir — böyük çıxarışda e-taxes pəncərəsinin donması aradan qalxdı.",
-    "- Portal sorğularında vaxt həddi indi cavabın tam gəlməsini də əhatə edir (yarımçıq qalan yükləmə sonsuz gözlətmir).",
-    "- Bəyannamə siyahıları illər üzrə paralel."
+    "AMMO TAX 31.16.33 — TƏCİLİ",
+    "- ƏDV Əvəzləşməsi / İlkin audit: depozit ödənişlərinin köhnədən yeniyə bölgüsündə qalığı ~1 qəpik olan qaimədə dövr sonsuz fırlanırdı — e-taxes pəncərəsi donur, hesablama «yüklənir»də qalırdı (Bayramov Samir). Düzəldildi: hər addımda irəliləyiş zəmanətlidir (300 təsadüfi sınaq: ən uzun 25 ms).",
+    "- Gömrük (e.customs) cavabına vaxt həddi — e.customs bağlıdırsa hesablamanı saxlamır (ƏDV, İlkin audit).",
+    "- «Nəticə hazırlanır» statusu ekranda görünür."
   ],
   "date": "2026-11-30",
-  "page": "https://github.com/Memmed91/ammo-suite-update/releases",
-  "setup": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.16.32/AMMO-TAX-Setup-31.16.32.exe",
-  "sha256": "e77c7f9c9df2120d8d6d4ae970c67517c491ef5533a785fcf46ad7538dc2c5a5"
+  "page": "https://github.com/Memmed91/ammo-suite-update/releases"
 }
