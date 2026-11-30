@@ -1,15 +1,15 @@
 {
-  "version": "31.16.31",
-  "asar": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.16.31/app.asar",
-  "asarSha256": "47d02fe2ac4a1ab58cc4e9c939b6639391d1e6d80b4ee3e71e392cc6eda3167e",
+  "version": "31.16.32",
+  "asar": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.16.32/app.asar",
+  "asarSha256": "914d9770a43f6942fc286ad058542bba89e9c4a8aa1db9d4890736c8a31467c4",
   "notes": [
-    "AMMO TAX 31.16.31",
-    "- Açıq səhifələr: hər bölmə (ƏDV Əvəzləşməsinin nəticəsi, Sürücü gəliri, Əmək haqqı, Gömrük səhifələri və s.) öz pəncərəsində arxa planda qalır — başqa bölməyə keçib qayıdanda nəticə, yazılanlar və vəziyyət itmir, yenidən yüklənmir. Yuxarı zolaqda açıq səhifələr görünür: basanda dərhal qayıdır, ✕ ilə bağlanır (orta düymə ilə də). Hesabdan çıxanda hamısı bağlanır.",
-    "- AMMO Vergi Masası: ƏDV Əvəzləşməsi, İlkin audit, Bəyannamələr və ƏDV analizi panellərində «↺ Son nəticəni aç» — yenidən hesablamadan.",
-    "- Ctrl + siçanın təkəri: böyüt / kiçilt (həm AMMO TAX panellərində, həm e-taxes, e.customs, ƏMAS-da); Ctrl + / Ctrl − / Ctrl 0 (100%). Seçilən ölçü yadda qalır."
+    "AMMO TAX 31.16.32",
+    "- ƏDV Əvəzləşməsi / İlkin audit — sürət və donma: ƏDV depozit hesabı artıq bütün dövr üçün bir böyük Excel kimi yox, il-il və BÜTÜN İLLƏR EYNİ ANDA yüklənir; hər il üçün vaxt həddi var (cavabın gövdəsi daxil), alınmasa portal JSON-u, yenə alınmasa rüblərə bölünür. Bağlı illər 7 gün yaddaşda qalır.",
+    "- Depozit hesabı hesablamanın ƏN ƏVVƏLİNDƏN, bəyannamələr və qaimələrlə paralel yüklənir (əvvəl ən sonda, ardıcıl idi). Status iki sətirdə: əsas addım + depozit (illər üzrə ✓).",
+    "- Excel oxuyucu: boş formatlı sütunlar sətirləri şişirtmir — böyük çıxarışda e-taxes pəncərəsinin donması aradan qalxdı.",
+    "- Portal sorğularında vaxt həddi indi cavabın tam gəlməsini də əhatə edir (yarımçıq qalan yükləmə sonsuz gözlətmir).",
+    "- Bəyannamə siyahıları illər üzrə paralel."
   ],
-  "date": "2026-11-29",
-  "page": "https://github.com/Memmed91/ammo-suite-update/releases",
-  "setup": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.16.31/AMMO-TAX-Setup-31.16.31.exe",
-  "sha256": "746eb897ee9f812e3187cab02b22d483e248d225e3858cda3dc8984a9d90e040"
+  "date": "2026-11-30",
+  "page": "https://github.com/Memmed91/ammo-suite-update/releases"
 }
