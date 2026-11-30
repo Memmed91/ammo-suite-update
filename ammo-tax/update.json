@@ -9,5 +9,7 @@
     "- «Nəticə hazırlanır» statusu ekranda görünür."
   ],
   "date": "2026-11-30",
-  "page": "https://github.com/Memmed91/ammo-suite-update/releases"
+  "page": "https://github.com/Memmed91/ammo-suite-update/releases",
+  "setup": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.16.33/AMMO-TAX-Setup-31.16.33.exe",
+  "sha256": "7874abb4607bdec642014318e450478d4b99037d1040314cb1ad661c74bb0e92"
 }
