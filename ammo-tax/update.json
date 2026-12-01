@@ -1,12 +1,10 @@
 {
-  "version": "31.16.36",
-  "asar": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.16.36/app.asar",
-  "asarSha256": "802d85a0aab2f25511ec027ef0e6e2c84d4c91a27b1e0752404e122d3288db4a",
+  "version": "31.16.37",
+  "asar": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.16.37/app.asar",
+  "asarSha256": "9eb56405a61c0efc4f970c683f8a07a4584441e4c5eea0a6d0a11d34739316db",
   "notes": [
-    "AMMO TAX 31.16.36 — TaskPanel/Lisenziya: Firebase-də köhnə giriş hesabı olan işçi (EMAIL_EXISTS) parol uyğun gəlsə avtomatik bağlanır; işçi adının əvəzinə «undefined» göstərilmir; aktiv login silinmir — əvvəl passivləşdirilir."
+    "AMMO TAX 31.16.37 — Əməkdaş yaratma: artıq mövcud olan giriş e-poçtu (admin daxil) yazılanda yeni profil yaradılmır və mövcud profilin üstünə yazılmır; təklif: yalnız əlaqə məlumatlarını yeniləmək (rol/parol dəyişmir). Admin öz rolunu itirə bilməz. Lisenziya panelində də eyni qoruma."
   ],
   "date": "2026-12-01",
-  "page": "https://github.com/Memmed91/ammo-suite-update/releases",
-  "setup": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.16.36/AMMO-TAX-Setup-31.16.36.exe",
-  "sha256": "ad75811426d6038b5616299ea51dccc83b0adb142e03d4b543e7fbaa76a53a6e"
+  "page": "https://github.com/Memmed91/ammo-suite-update/releases"
 }
