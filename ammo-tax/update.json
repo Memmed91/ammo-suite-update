@@ -6,5 +6,7 @@
     "AMMO TAX 31.16.36 — TaskPanel/Lisenziya: Firebase-də köhnə giriş hesabı olan işçi (EMAIL_EXISTS) parol uyğun gəlsə avtomatik bağlanır; işçi adının əvəzinə «undefined» göstərilmir; aktiv login silinmir — əvvəl passivləşdirilir."
   ],
   "date": "2026-12-01",
-  "page": "https://github.com/Memmed91/ammo-suite-update/releases"
+  "page": "https://github.com/Memmed91/ammo-suite-update/releases",
+  "setup": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.16.36/AMMO-TAX-Setup-31.16.36.exe",
+  "sha256": "ad75811426d6038b5616299ea51dccc83b0adb142e03d4b543e7fbaa76a53a6e"
 }
