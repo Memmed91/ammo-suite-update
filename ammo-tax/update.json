@@ -6,5 +6,7 @@
     "AMMO TAX 31.16.35 — Baş ofis ortaq bazası (admin + işçilər eyni məlumatı görür), şirkətlər arası tam təcrid (tapşırıqlar, işçilər, sahibkarlar), Sahibkarlar Excel-i (ASAN İmza formatı da) artıq lisenziya bölməsinə düşmür, lisenziya siyahısında sağ düymə → Sil, Təhlükəsizlik və nəzarət paneli (hücum cəhdləri IP ilə, giriş bloku, yeniləmə vəziyyəti, baza uyğunsuzluqları), itən yerli məlumatın buluda bərpası."
   ],
   "date": "2026-12-01",
-  "page": "https://github.com/Memmed91/ammo-suite-update/releases"
+  "page": "https://github.com/Memmed91/ammo-suite-update/releases",
+  "setup": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.16.35/AMMO-TAX-Setup-31.16.35.exe",
+  "sha256": "56fe0d9f62e5da45b16b5db0bdd4ea9b0b0049ff72758e63ebfe27e5a893b182"
 }
