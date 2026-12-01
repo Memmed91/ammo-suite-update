@@ -1,12 +1,10 @@
 {
-  "version": "31.16.35",
-  "asar": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.16.35/app.asar",
-  "asarSha256": "6f79591eb6014e2b9388e8db440525d3bac85fed3afc3c6a641f088d210690a4",
+  "version": "31.16.36",
+  "asar": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.16.36/app.asar",
+  "asarSha256": "802d85a0aab2f25511ec027ef0e6e2c84d4c91a27b1e0752404e122d3288db4a",
   "notes": [
-    "AMMO TAX 31.16.35 — Baş ofis ortaq bazası (admin + işçilər eyni məlumatı görür), şirkətlər arası tam təcrid (tapşırıqlar, işçilər, sahibkarlar), Sahibkarlar Excel-i (ASAN İmza formatı da) artıq lisenziya bölməsinə düşmür, lisenziya siyahısında sağ düymə → Sil, Təhlükəsizlik və nəzarət paneli (hücum cəhdləri IP ilə, giriş bloku, yeniləmə vəziyyəti, baza uyğunsuzluqları), itən yerli məlumatın buluda bərpası."
+    "AMMO TAX 31.16.36 — TaskPanel/Lisenziya: Firebase-də köhnə giriş hesabı olan işçi (EMAIL_EXISTS) parol uyğun gəlsə avtomatik bağlanır; işçi adının əvəzinə «undefined» göstərilmir; aktiv login silinmir — əvvəl passivləşdirilir."
   ],
   "date": "2026-12-01",
-  "page": "https://github.com/Memmed91/ammo-suite-update/releases",
-  "setup": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.16.35/AMMO-TAX-Setup-31.16.35.exe",
-  "sha256": "56fe0d9f62e5da45b16b5db0bdd4ea9b0b0049ff72758e63ebfe27e5a893b182"
+  "page": "https://github.com/Memmed91/ammo-suite-update/releases"
 }
