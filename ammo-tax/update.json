@@ -6,5 +6,7 @@
     "AMMO TAX 31.16.38 — Tapşırıq paneli: «Düzəlt» rejimində giriş e-poçtu dəyişdirilsə forma avtomatik «Yeni əməkdaş»a keçir (köhnə profil toxunulmaz); «✕ Düzəlişi ləğv et» düyməsi."
   ],
   "date": "2026-12-01",
-  "page": "https://github.com/Memmed91/ammo-suite-update/releases"
+  "page": "https://github.com/Memmed91/ammo-suite-update/releases",
+  "setup": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.16.38/AMMO-TAX-Setup-31.16.38.exe",
+  "sha256": "bbe59fbdeb970d3ffd6c01df385a4ec781192f9eafed372cc7d7e8dc0b05b7ce"
 }
