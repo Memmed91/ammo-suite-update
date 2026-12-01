@@ -6,5 +6,7 @@
     "AMMO TAX 31.16.39 — Tapşırıq məktubları: e-poçt artıq əsas prosesdən göndərilir (əvvəl tapşırıq panelinin mesajı arxa fona çatmırdı, heç bir məktub getmirdi). Göndərilməyən məktublar avtomatik yenidən göndərilir (son 14 gün, 3 cəhd)."
   ],
   "date": "2026-12-01",
-  "page": "https://github.com/Memmed91/ammo-suite-update/releases"
+  "page": "https://github.com/Memmed91/ammo-suite-update/releases",
+  "setup": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.16.39/AMMO-TAX-Setup-31.16.39.exe",
+  "sha256": "d25df752f83d04b8d31688887ded1425587b08db9b0f637a2bd987b19f31efb4"
 }
