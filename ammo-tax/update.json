@@ -1,12 +1,10 @@
 {
-  "version": "31.16.37",
-  "asar": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.16.37/app.asar",
-  "asarSha256": "9eb56405a61c0efc4f970c683f8a07a4584441e4c5eea0a6d0a11d34739316db",
+  "version": "31.16.38",
+  "asar": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.16.38/app.asar",
+  "asarSha256": "57fa4ddf367da7c7b2b58d9a960605d2c4a1f0df5188b11a86763e6df2ff06bb",
   "notes": [
-    "AMMO TAX 31.16.37 — Əməkdaş yaratma: artıq mövcud olan giriş e-poçtu (admin daxil) yazılanda yeni profil yaradılmır və mövcud profilin üstünə yazılmır; təklif: yalnız əlaqə məlumatlarını yeniləmək (rol/parol dəyişmir). Admin öz rolunu itirə bilməz. Lisenziya panelində də eyni qoruma."
+    "AMMO TAX 31.16.38 — Tapşırıq paneli: «Düzəlt» rejimində giriş e-poçtu dəyişdirilsə forma avtomatik «Yeni əməkdaş»a keçir (köhnə profil toxunulmaz); «✕ Düzəlişi ləğv et» düyməsi."
   ],
   "date": "2026-12-01",
-  "page": "https://github.com/Memmed91/ammo-suite-update/releases",
-  "setup": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.16.37/AMMO-TAX-Setup-31.16.37.exe",
-  "sha256": "2181f9dc3164d20791b6584dc710ff93482cac044dee1d4a5320bc8ec1bee141"
+  "page": "https://github.com/Memmed91/ammo-suite-update/releases"
 }
