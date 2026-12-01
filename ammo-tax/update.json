@@ -1,12 +1,10 @@
 {
-  "version": "31.16.38",
-  "asar": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.16.38/app.asar",
-  "asarSha256": "57fa4ddf367da7c7b2b58d9a960605d2c4a1f0df5188b11a86763e6df2ff06bb",
+  "version": "31.16.39",
+  "asar": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.16.39/app.asar",
+  "asarSha256": "fd02ccb196cf757311afdbe36880ddd492cbc1afcce705cd74f8ee48dde7e8d8",
   "notes": [
-    "AMMO TAX 31.16.38 — Tapşırıq paneli: «Düzəlt» rejimində giriş e-poçtu dəyişdirilsə forma avtomatik «Yeni əməkdaş»a keçir (köhnə profil toxunulmaz); «✕ Düzəlişi ləğv et» düyməsi."
+    "AMMO TAX 31.16.39 — Tapşırıq məktubları: e-poçt artıq əsas prosesdən göndərilir (əvvəl tapşırıq panelinin mesajı arxa fona çatmırdı, heç bir məktub getmirdi). Göndərilməyən məktublar avtomatik yenidən göndərilir (son 14 gün, 3 cəhd)."
   ],
   "date": "2026-12-01",
-  "page": "https://github.com/Memmed91/ammo-suite-update/releases",
-  "setup": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.16.38/AMMO-TAX-Setup-31.16.38.exe",
-  "sha256": "bbe59fbdeb970d3ffd6c01df385a4ec781192f9eafed372cc7d7e8dc0b05b7ce"
+  "page": "https://github.com/Memmed91/ammo-suite-update/releases"
 }
