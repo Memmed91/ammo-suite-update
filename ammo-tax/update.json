@@ -6,5 +6,7 @@
     "AMMO TAX 31.16.37 — Əməkdaş yaratma: artıq mövcud olan giriş e-poçtu (admin daxil) yazılanda yeni profil yaradılmır və mövcud profilin üstünə yazılmır; təklif: yalnız əlaqə məlumatlarını yeniləmək (rol/parol dəyişmir). Admin öz rolunu itirə bilməz. Lisenziya panelində də eyni qoruma."
   ],
   "date": "2026-12-01",
-  "page": "https://github.com/Memmed91/ammo-suite-update/releases"
+  "page": "https://github.com/Memmed91/ammo-suite-update/releases",
+  "setup": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.16.37/AMMO-TAX-Setup-31.16.37.exe",
+  "sha256": "2181f9dc3164d20791b6584dc710ff93482cac044dee1d4a5320bc8ec1bee141"
 }
