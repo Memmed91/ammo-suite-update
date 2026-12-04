@@ -1,12 +1,10 @@
 {
-  "version": "31.16.40",
-  "asar": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.16.40/app.asar",
-  "asarSha256": "4bc69358cda5957d1580765b224f3d8a1b8ad428c1bbc3a23be271a10b71b714",
+  "version": "31.16.41",
+  "asar": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.16.41/app.asar",
+  "asarSha256": "127443281cb95e0288c8e7ae522ed8d5b2db568a775aa91648304271eed32e88",
   "notes": [
-    "AMMO TAX 31.16.40 — Sürücü gəliri: cədvəl atılan kimi xidmət haqqı bu ay ödəməyən hər sürücüdən avtomatik tutulur (ayda 1 dəfə), sonra əl ilə dəyişmək olur; «hamısını ləğv et» artıq geri qayıtmır; fərdi məbləğ yadda qalır."
+    "AMMO TAX 31.16.41 — Sürücü gəliri / Direktor hesabatı: aylıq ödəniş limiti (Musa — ayda 2 × 75 ₼). Bu ay vəziyyəti (1/2, 2/2), məbləğ avtomatik; limitdən artıq ödəniş qeyd ediləndə «bu ödəniş ARTIQDIR» xəbərdarlığı; növbəti ay sıfırlanır; Ayarlarda dəyişdirilir. Testlər: 10 məntiq + brauzer testi."
   ],
   "date": "2026-12-04",
-  "page": "https://github.com/Memmed91/ammo-suite-update/releases",
-  "setup": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.16.40/AMMO-TAX-Setup-31.16.40.exe",
-  "sha256": "a9edd4508bc5b183afefb3d2368718864f3f51a8b357c14e5159b7ad1810e36d"
+  "page": "https://github.com/Memmed91/ammo-suite-update/releases"
 }
