@@ -1,12 +1,10 @@
 {
-  "version": "31.16.41",
-  "asar": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.16.41/app.asar",
-  "asarSha256": "127443281cb95e0288c8e7ae522ed8d5b2db568a775aa91648304271eed32e88",
+  "version": "31.16.42",
+  "asar": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.16.42/app.asar",
+  "asarSha256": "65857cb52f4790596960837843bbcd4ee61f2907ba227a9fddf2b8f64950c73b",
   "notes": [
-    "AMMO TAX 31.16.41 — Sürücü gəliri / Direktor hesabatı: aylıq ödəniş limiti (Musa — ayda 2 × 75 ₼). Bu ay vəziyyəti (1/2, 2/2), məbləğ avtomatik; limitdən artıq ödəniş qeyd ediləndə «bu ödəniş ARTIQDIR» xəbərdarlığı; növbəti ay sıfırlanır; Ayarlarda dəyişdirilir. Testlər: 10 məntiq + brauzer testi."
+    "AMMO TAX 31.16.42 — ƏDV Əvəzləşməsi: ƏDV qeydiyyatı tarixi portalın öz «Mükəlləfiyyətlər»/profil məlumatından avtomatik götürülür; qeydiyyatdan əvvəlki qaimələrdə (ödənilsə belə) əvəzləşmə hüququ YOXDUR, balansda ayrıca göstərilir; köhnə nəticələr açılanda da düzəlir. Test: Baxşəliyev Bəhruz (01.02.2025) — 2024 AZPETROL qaimələri 1 963,69 ₼ artıq hüquq deyil."
   ],
   "date": "2026-12-04",
-  "page": "https://github.com/Memmed91/ammo-suite-update/releases",
-  "setup": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.16.41/AMMO-TAX-Setup-31.16.41.exe",
-  "sha256": "894d2d25a6a33cf49e662c6a73216e635984f62abb132b5509a8a3dbf603c259"
+  "page": "https://github.com/Memmed91/ammo-suite-update/releases"
 }
