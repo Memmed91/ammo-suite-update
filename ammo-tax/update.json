@@ -6,5 +6,7 @@
     "AMMO TAX 31.16.43 — ƏDV Əvəzləşməsi: dövr ƏDV mükəlləfiyyətinin BAŞLAMA TARİXİNDƏN (məs. 01.03.2025) avtomatik götürülür, ondan əvvəlki tarixlər qəti nəzərə alınmır (qaimələr, ödənişlər, balans, aylar); «Başlama dövrü» yalnız bəyannamə ayları üçündür (ondan əvvəlki aylar «bəyannamə yoxdur» sayılmır). Testlər: 11 + 10."
   ],
   "date": "2026-12-04",
-  "page": "https://github.com/Memmed91/ammo-suite-update/releases"
+  "page": "https://github.com/Memmed91/ammo-suite-update/releases",
+  "setup": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.16.43/AMMO-TAX-Setup-31.16.43.exe",
+  "sha256": "485cf79efb1c7b43e8faffe8a72f9c80c57145557d91b91f4b5aeb3a5d540e59"
 }
