@@ -1,12 +1,10 @@
 {
-  "version": "31.16.39",
-  "asar": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.16.39/app.asar",
-  "asarSha256": "fd02ccb196cf757311afdbe36880ddd492cbc1afcce705cd74f8ee48dde7e8d8",
+  "version": "31.16.40",
+  "asar": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.16.40/app.asar",
+  "asarSha256": "4bc69358cda5957d1580765b224f3d8a1b8ad428c1bbc3a23be271a10b71b714",
   "notes": [
-    "AMMO TAX 31.16.39 — Tapşırıq məktubları: e-poçt artıq əsas prosesdən göndərilir (əvvəl tapşırıq panelinin mesajı arxa fona çatmırdı, heç bir məktub getmirdi). Göndərilməyən məktublar avtomatik yenidən göndərilir (son 14 gün, 3 cəhd)."
+    "AMMO TAX 31.16.40 — Sürücü gəliri: cədvəl atılan kimi xidmət haqqı bu ay ödəməyən hər sürücüdən avtomatik tutulur (ayda 1 dəfə), sonra əl ilə dəyişmək olur; «hamısını ləğv et» artıq geri qayıtmır; fərdi məbləğ yadda qalır."
   ],
-  "date": "2026-12-01",
-  "page": "https://github.com/Memmed91/ammo-suite-update/releases",
-  "setup": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.16.39/AMMO-TAX-Setup-31.16.39.exe",
-  "sha256": "d25df752f83d04b8d31688887ded1425587b08db9b0f637a2bd987b19f31efb4"
+  "date": "2026-12-04",
+  "page": "https://github.com/Memmed91/ammo-suite-update/releases"
 }
