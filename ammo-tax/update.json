@@ -1,12 +1,10 @@
 {
-  "version": "31.16.42",
-  "asar": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.16.42/app.asar",
-  "asarSha256": "65857cb52f4790596960837843bbcd4ee61f2907ba227a9fddf2b8f64950c73b",
+  "version": "31.16.43",
+  "asar": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.16.43/app.asar",
+  "asarSha256": "2c85f4633a84ad26c752e190ead011460f6cd837def547fa2991ca3070c7588d",
   "notes": [
-    "AMMO TAX 31.16.42 — ƏDV Əvəzləşməsi: ƏDV qeydiyyatı tarixi portalın öz «Mükəlləfiyyətlər»/profil məlumatından avtomatik götürülür; qeydiyyatdan əvvəlki qaimələrdə (ödənilsə belə) əvəzləşmə hüququ YOXDUR, balansda ayrıca göstərilir; köhnə nəticələr açılanda da düzəlir. Test: Baxşəliyev Bəhruz (01.02.2025) — 2024 AZPETROL qaimələri 1 963,69 ₼ artıq hüquq deyil."
+    "AMMO TAX 31.16.43 — ƏDV Əvəzləşməsi: dövr ƏDV mükəlləfiyyətinin BAŞLAMA TARİXİNDƏN (məs. 01.03.2025) avtomatik götürülür, ondan əvvəlki tarixlər qəti nəzərə alınmır (qaimələr, ödənişlər, balans, aylar); «Başlama dövrü» yalnız bəyannamə ayları üçündür (ondan əvvəlki aylar «bəyannamə yoxdur» sayılmır). Testlər: 11 + 10."
   ],
   "date": "2026-12-04",
-  "page": "https://github.com/Memmed91/ammo-suite-update/releases",
-  "setup": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.16.42/AMMO-TAX-Setup-31.16.42.exe",
-  "sha256": "4505f6b0a4d838d610fbd1732bd9cd0293eea53441ea7445206de9bba42e416d"
+  "page": "https://github.com/Memmed91/ammo-suite-update/releases"
 }
