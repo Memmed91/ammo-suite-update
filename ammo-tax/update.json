@@ -6,5 +6,7 @@
     "AMMO TAX 31.16.41 — Sürücü gəliri / Direktor hesabatı: aylıq ödəniş limiti (Musa — ayda 2 × 75 ₼). Bu ay vəziyyəti (1/2, 2/2), məbləğ avtomatik; limitdən artıq ödəniş qeyd ediləndə «bu ödəniş ARTIQDIR» xəbərdarlığı; növbəti ay sıfırlanır; Ayarlarda dəyişdirilir. Testlər: 10 məntiq + brauzer testi."
   ],
   "date": "2026-12-04",
-  "page": "https://github.com/Memmed91/ammo-suite-update/releases"
+  "page": "https://github.com/Memmed91/ammo-suite-update/releases",
+  "setup": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.16.41/AMMO-TAX-Setup-31.16.41.exe",
+  "sha256": "894d2d25a6a33cf49e662c6a73216e635984f62abb132b5509a8a3dbf603c259"
 }
