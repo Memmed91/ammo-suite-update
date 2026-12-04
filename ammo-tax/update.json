@@ -6,5 +6,7 @@
     "AMMO TAX 31.16.40 — Sürücü gəliri: cədvəl atılan kimi xidmət haqqı bu ay ödəməyən hər sürücüdən avtomatik tutulur (ayda 1 dəfə), sonra əl ilə dəyişmək olur; «hamısını ləğv et» artıq geri qayıtmır; fərdi məbləğ yadda qalır."
   ],
   "date": "2026-12-04",
-  "page": "https://github.com/Memmed91/ammo-suite-update/releases"
+  "page": "https://github.com/Memmed91/ammo-suite-update/releases",
+  "setup": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.16.40/AMMO-TAX-Setup-31.16.40.exe",
+  "sha256": "a9edd4508bc5b183afefb3d2368718864f3f51a8b357c14e5159b7ad1810e36d"
 }
