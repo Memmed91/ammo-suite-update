@@ -1,12 +1,10 @@
 {
-  "version": "31.16.46",
-  "asar": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.16.46/app.asar",
-  "asarSha256": "b9be678f50fe056adbc4c21de006d1157431767f2b6b03e4b368b6eeea414cfa",
+  "version": "31.16.47",
+  "asar": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.16.47/app.asar",
+  "asarSha256": "3463aab47363ffd3d71d2bf0d2af720508475ef92c9c6bbbe3de79cdf43dea0a",
   "notes": [
-    "AMMO TAX 31.16.46 — ASAN Doldur (xarici brauzer): MyGovID-nin yeni Angular giriş formasında nömrə, İstifadəçi ID və operator prefiksi (050/055/077…) artıq düzgün dolur. Köhnə üsul (klaviatura imitasiyası) ayrıca «Prefiks» seçimini və dəyişən xana adlarını tuta bilmirdi — indi Windows UI Automation ilə hər xana birbaşa, dəqiq doldurulur; alınmasa SendKeys ehtiyat qalır. Proqramın öz brauzerindəki doldurma və hesablama sürəti dəyişməyib."
+    "AMMO TAX 31.16.47 — ASAN Doldur (AMMO portalı). e-taxes-in yeni giriş forması (new.e-taxes.gov.az, React/Ant) gec render olduğu üçün ASAN Doldur hədəfi səhvən «Brauzer (Chrome)»-a düşür və girişi xarici Chrome-a aparırdı. İndi: (1) forma tapılana qədər bir neçə dəfə yoxlanılır; (2) avtomatik rejimdə şirkətə basanda əvvəlcə açıq AMMO portalı yoxlanılır — forma oradadırsa nömrə və İstifadəçi ID elə həmin səhifəyə yazılır. Əl ilə «Brauzer (Chrome)» seçilibsə, əvvəlki kimi xarici brauzerə yazılır (31.16.46 UIA)."
   ],
   "date": "2026-12-07",
-  "page": "https://github.com/Memmed91/ammo-suite-update/releases",
-  "setup": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.16.46/AMMO-TAX-Setup-31.16.46.exe",
-  "sha256": "431c0ea3ecf33a37d4bfc3ccb35a4b4aa734660530a9af1e625a9ced5e57002b"
+  "page": "https://github.com/Memmed91/ammo-suite-update/releases"
 }
