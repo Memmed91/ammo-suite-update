@@ -6,5 +6,7 @@
     "AMMO TAX 31.16.51 — ASAN Doldur hədəf məntiqi (aralıq problem düzəldildi). Hədəf aşkarlanması vaxta bağlı idi: e-taxes React forması gec render olanda hədəf «Brauzer (Chrome)»-a düşür və basanda səni xarici Chrome-a aparırdı. İndi: xaricdən (Ctrl+Alt+A hotkey ilə) açılmayıbsa, şirkətə basanda HƏMİŞƏ əvvəlcə açıq AMMO portalındakı forma CANLI yoxlanır (köhnə/boş scan nəzərə alınmır) — forma varsa elə oraya yazılır, yoxdursa yalnız onda brauzerə keçir. «Brauzer (Chrome)» seçimi artıq xarici rejimi məcbur edir; «AMMO portalı» içəriyə yazır."
   ],
   "date": "2026-12-07",
-  "page": "https://github.com/Memmed91/ammo-suite-update/releases"
+  "page": "https://github.com/Memmed91/ammo-suite-update/releases",
+  "setup": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.16.51/AMMO-TAX-Setup-31.16.51.exe",
+  "sha256": "f57d5fdcec3fa2f3e17a4de9bd36d7a0d82f3bc75c7f104df242f232ccd61ffd"
 }
