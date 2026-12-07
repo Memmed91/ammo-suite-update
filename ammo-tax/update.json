@@ -6,5 +6,7 @@
     "AMMO TAX 31.16.46 — ASAN Doldur (xarici brauzer): MyGovID-nin yeni Angular giriş formasında nömrə, İstifadəçi ID və operator prefiksi (050/055/077…) artıq düzgün dolur. Köhnə üsul (klaviatura imitasiyası) ayrıca «Prefiks» seçimini və dəyişən xana adlarını tuta bilmirdi — indi Windows UI Automation ilə hər xana birbaşa, dəqiq doldurulur; alınmasa SendKeys ehtiyat qalır. Proqramın öz brauzerindəki doldurma və hesablama sürəti dəyişməyib."
   ],
   "date": "2026-12-07",
-  "page": "https://github.com/Memmed91/ammo-suite-update/releases"
+  "page": "https://github.com/Memmed91/ammo-suite-update/releases",
+  "setup": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.16.46/AMMO-TAX-Setup-31.16.46.exe",
+  "sha256": "431c0ea3ecf33a37d4bfc3ccb35a4b4aa734660530a9af1e625a9ced5e57002b"
 }
