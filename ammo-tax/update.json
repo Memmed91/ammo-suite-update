@@ -1,12 +1,10 @@
 {
-  "version": "31.16.48",
-  "asar": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.16.48/app.asar",
-  "asarSha256": "3123d5053408f6c4a774932c19b029c6d1c206605c9f36d4e55fb833827cc831",
+  "version": "31.16.49",
+  "asar": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.16.49/app.asar",
+  "asarSha256": "0ea678f02cc9a5b447d658c2725544fc6c80fd8cbfba8fb581a659935950f1f4",
   "notes": [
-    "AMMO TAX 31.16.48 — ASAN Doldur (AMMO portalı) ƏSL DÜZƏLİŞ. Qoruma (obfuskasiya) 31.16.44-dən asan-fill.js-in sonuna ';' əlavə edir və '(async function(){})' ifadəsi heç vaxt çağırılmırdı → proqramın öz portalında (e-taxes, mygov ID, ƏMAS, e.customs) nömrə/İstifadəçi ID doldurulmurdu (basanda «yazıldı» görünsə də xanalar boş qalırdı). İndi asan-fill.js özünü window.__ammoAsanFill-ə mənimsədir və adla çağırılır — obfuskasiyanın kod sırasından asılı deyil. Qorunmuş build-də funksiyanın işlədiyi yoxlandı. (31.16.47 hədəf düzəlişi ilə birlikdə işləyir.)"
+    "AMMO TAX 31.16.49 — ASAN Doldur: AMMO portalındakı ASAN Doldur pəncərəsinə «⬇ Eksport» düyməsi əlavə olundu (əvvəl yalnız İmport var idi). Bütün şirkətlər TaxPro ilə EYNİ Excel formatında yüklənir: Təşkilati forma, Şirkət / Sahibkar, VÖEN, ASAN nömrə, İD, PIN1, PIN2, PUK, Qeyd — PIN1/PIN2/PUK həmişə boş (təhlükəsizlik). SheetJS alınmasa CSV ehtiyat. İdxal onsuz da bu formatı oxuyurdu → TaxPro ↔ AMMO TAX arasında asan köçürmə."
   ],
   "date": "2026-12-07",
-  "page": "https://github.com/Memmed91/ammo-suite-update/releases",
-  "setup": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.16.48/AMMO-TAX-Setup-31.16.48.exe",
-  "sha256": "e50687fdfb5e1cb3f0112c04d53f0aa344bb05166f121050e60d60f04853f1a1"
+  "page": "https://github.com/Memmed91/ammo-suite-update/releases"
 }
