@@ -1,12 +1,10 @@
 {
-  "version": "31.16.49",
-  "asar": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.16.49/app.asar",
-  "asarSha256": "0ea678f02cc9a5b447d658c2725544fc6c80fd8cbfba8fb581a659935950f1f4",
+  "version": "31.16.50",
+  "asar": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.16.50/app.asar",
+  "asarSha256": "2cbf30f896f7462cbd9c747c134dfbb877fcfeb322873f14282da4201126a7cb",
   "notes": [
-    "AMMO TAX 31.16.49 — ASAN Doldur: AMMO portalındakı ASAN Doldur pəncərəsinə «⬇ Eksport» düyməsi əlavə olundu (əvvəl yalnız İmport var idi). Bütün şirkətlər TaxPro ilə EYNİ Excel formatında yüklənir: Təşkilati forma, Şirkət / Sahibkar, VÖEN, ASAN nömrə, İD, PIN1, PIN2, PUK, Qeyd — PIN1/PIN2/PUK həmişə boş (təhlükəsizlik). SheetJS alınmasa CSV ehtiyat. İdxal onsuz da bu formatı oxuyurdu → TaxPro ↔ AMMO TAX arasında asan köçürmə."
+    "AMMO TAX 31.16.50 — ASAN Doldur: «＋ Yeni», «⬆ İmport» və «⬇ Eksport» düymələri YUXARI panelə köçürüldü. Əvvəl aşağıda idi və şirkət siyahısı uzun olanda (18 şirkət) pəncərə ekrandan daşıb düymələri kəsirdi — görünmürdü. İndi düymələr həmişə yuxarıda görünür, siyahı öz içində sürüşür (flex layout düzəlişi: #apMain və siyahı daxilən scroll, düymələr/qeyd həmişə görünür)."
   ],
   "date": "2026-12-07",
-  "page": "https://github.com/Memmed91/ammo-suite-update/releases",
-  "setup": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.16.49/AMMO-TAX-Setup-31.16.49.exe",
-  "sha256": "c2d504f69ba7ee4afe0952caac58b24df4d59c0822077528e1cb0431f8aee9c2"
+  "page": "https://github.com/Memmed91/ammo-suite-update/releases"
 }
