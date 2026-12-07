@@ -1,12 +1,10 @@
 {
-  "version": "31.16.47",
-  "asar": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.16.47/app.asar",
-  "asarSha256": "3463aab47363ffd3d71d2bf0d2af720508475ef92c9c6bbbe3de79cdf43dea0a",
+  "version": "31.16.48",
+  "asar": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.16.48/app.asar",
+  "asarSha256": "3123d5053408f6c4a774932c19b029c6d1c206605c9f36d4e55fb833827cc831",
   "notes": [
-    "AMMO TAX 31.16.47 — ASAN Doldur (AMMO portalı). e-taxes-in yeni giriş forması (new.e-taxes.gov.az, React/Ant) gec render olduğu üçün ASAN Doldur hədəfi səhvən «Brauzer (Chrome)»-a düşür və girişi xarici Chrome-a aparırdı. İndi: (1) forma tapılana qədər bir neçə dəfə yoxlanılır; (2) avtomatik rejimdə şirkətə basanda əvvəlcə açıq AMMO portalı yoxlanılır — forma oradadırsa nömrə və İstifadəçi ID elə həmin səhifəyə yazılır. Əl ilə «Brauzer (Chrome)» seçilibsə, əvvəlki kimi xarici brauzerə yazılır (31.16.46 UIA)."
+    "AMMO TAX 31.16.48 — ASAN Doldur (AMMO portalı) ƏSL DÜZƏLİŞ. Qoruma (obfuskasiya) 31.16.44-dən asan-fill.js-in sonuna ';' əlavə edir və '(async function(){})' ifadəsi heç vaxt çağırılmırdı → proqramın öz portalında (e-taxes, mygov ID, ƏMAS, e.customs) nömrə/İstifadəçi ID doldurulmurdu (basanda «yazıldı» görünsə də xanalar boş qalırdı). İndi asan-fill.js özünü window.__ammoAsanFill-ə mənimsədir və adla çağırılır — obfuskasiyanın kod sırasından asılı deyil. Qorunmuş build-də funksiyanın işlədiyi yoxlandı. (31.16.47 hədəf düzəlişi ilə birlikdə işləyir.)"
   ],
   "date": "2026-12-07",
-  "page": "https://github.com/Memmed91/ammo-suite-update/releases",
-  "setup": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.16.47/AMMO-TAX-Setup-31.16.47.exe",
-  "sha256": "f884f01db7811decc253a60b637a9edc5d86ade83ad24f18dbbdc6f0e90655f4"
+  "page": "https://github.com/Memmed91/ammo-suite-update/releases"
 }
