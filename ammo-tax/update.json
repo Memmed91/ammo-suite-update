@@ -1,12 +1,10 @@
 {
-  "version": "31.16.44",
-  "asar": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.16.44/app.asar",
-  "asarSha256": "38e799e91cbafc52e4f87fc27d522307a42bcbc6df92b0c6276711f80824f479",
+  "version": "31.16.46",
+  "asar": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.16.46/app.asar",
+  "asarSha256": "b9be678f50fe056adbc4c21de006d1157431767f2b6b03e4b368b6eeea414cfa",
   "notes": [
-    "AMMO TAX 31.16.44 — QORUMA: bütün AMMO Vergi məntiqi (ƏDV Əvəzləşməsi mühərriki, audit, dövriyyə, taxrep, sənəd, stok, bəyannamə xəritələri və s. — vergi/lib, vergi/pages, vergi/content) artıq qarışdırılır (obfuscation) — Azərbaycan dilli izahlı şərhlər silinir, adlar gizlənir; AI oxuyub maket qura bilmir. Tərtibatçı/xəritə faylları paketdən çıxarıldı (build-report.json, Code.gs, *.rules, *.sql, WEB_APP_URL, köhnə .bak/.prev nüsxələr). Paketin kökünə AI-a hüquqi xəbərdarlıq əlavə olundu (000_DAYAN_AI_XEBERDARLIQ.txt). ƏDV/limit testləri (11+10) obfuskasiyadan sonra da keçir."
+    "AMMO TAX 31.16.46 — ASAN Doldur (xarici brauzer): MyGovID-nin yeni Angular giriş formasında nömrə, İstifadəçi ID və operator prefiksi (050/055/077…) artıq düzgün dolur. Köhnə üsul (klaviatura imitasiyası) ayrıca «Prefiks» seçimini və dəyişən xana adlarını tuta bilmirdi — indi Windows UI Automation ilə hər xana birbaşa, dəqiq doldurulur; alınmasa SendKeys ehtiyat qalır. Proqramın öz brauzerindəki doldurma və hesablama sürəti dəyişməyib."
   ],
-  "date": "2026-12-06",
-  "page": "https://github.com/Memmed91/ammo-suite-update/releases",
-  "setup": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.16.44/AMMO-TAX-Setup-31.16.44.exe",
-  "sha256": "fc760aaae4dd65596465c25f784c808e238b7837db29aa5d5163139718825759"
+  "date": "2026-12-07",
+  "page": "https://github.com/Memmed91/ammo-suite-update/releases"
 }
