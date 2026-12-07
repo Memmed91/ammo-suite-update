@@ -6,5 +6,7 @@
     "AMMO TAX 31.16.50 — ASAN Doldur: «＋ Yeni», «⬆ İmport» və «⬇ Eksport» düymələri YUXARI panelə köçürüldü. Əvvəl aşağıda idi və şirkət siyahısı uzun olanda (18 şirkət) pəncərə ekrandan daşıb düymələri kəsirdi — görünmürdü. İndi düymələr həmişə yuxarıda görünür, siyahı öz içində sürüşür (flex layout düzəlişi: #apMain və siyahı daxilən scroll, düymələr/qeyd həmişə görünür)."
   ],
   "date": "2026-12-07",
-  "page": "https://github.com/Memmed91/ammo-suite-update/releases"
+  "page": "https://github.com/Memmed91/ammo-suite-update/releases",
+  "setup": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.16.50/AMMO-TAX-Setup-31.16.50.exe",
+  "sha256": "c7995a81db36170ce9e1640587d42a054b059271ff47a54f9756ee3cb0cccbe8"
 }
