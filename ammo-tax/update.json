@@ -6,5 +6,7 @@
     "AMMO TAX 31.16.47 — ASAN Doldur (AMMO portalı). e-taxes-in yeni giriş forması (new.e-taxes.gov.az, React/Ant) gec render olduğu üçün ASAN Doldur hədəfi səhvən «Brauzer (Chrome)»-a düşür və girişi xarici Chrome-a aparırdı. İndi: (1) forma tapılana qədər bir neçə dəfə yoxlanılır; (2) avtomatik rejimdə şirkətə basanda əvvəlcə açıq AMMO portalı yoxlanılır — forma oradadırsa nömrə və İstifadəçi ID elə həmin səhifəyə yazılır. Əl ilə «Brauzer (Chrome)» seçilibsə, əvvəlki kimi xarici brauzerə yazılır (31.16.46 UIA)."
   ],
   "date": "2026-12-07",
-  "page": "https://github.com/Memmed91/ammo-suite-update/releases"
+  "page": "https://github.com/Memmed91/ammo-suite-update/releases",
+  "setup": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.16.47/AMMO-TAX-Setup-31.16.47.exe",
+  "sha256": "f884f01db7811decc253a60b637a9edc5d86ade83ad24f18dbbdc6f0e90655f4"
 }
