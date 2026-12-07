@@ -6,5 +6,7 @@
     "AMMO TAX 31.16.48 — ASAN Doldur (AMMO portalı) ƏSL DÜZƏLİŞ. Qoruma (obfuskasiya) 31.16.44-dən asan-fill.js-in sonuna ';' əlavə edir və '(async function(){})' ifadəsi heç vaxt çağırılmırdı → proqramın öz portalında (e-taxes, mygov ID, ƏMAS, e.customs) nömrə/İstifadəçi ID doldurulmurdu (basanda «yazıldı» görünsə də xanalar boş qalırdı). İndi asan-fill.js özünü window.__ammoAsanFill-ə mənimsədir və adla çağırılır — obfuskasiyanın kod sırasından asılı deyil. Qorunmuş build-də funksiyanın işlədiyi yoxlandı. (31.16.47 hədəf düzəlişi ilə birlikdə işləyir.)"
   ],
   "date": "2026-12-07",
-  "page": "https://github.com/Memmed91/ammo-suite-update/releases"
+  "page": "https://github.com/Memmed91/ammo-suite-update/releases",
+  "setup": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.16.48/AMMO-TAX-Setup-31.16.48.exe",
+  "sha256": "e50687fdfb5e1cb3f0112c04d53f0aa344bb05166f121050e60d60f04853f1a1"
 }
