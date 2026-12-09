@@ -8,5 +8,7 @@
     "Düzəliş: ƏMAS-da açıq olan işəgötürən əsas götürülür (əmək müqavilələri oradan gəlir). e-taxes başqa şirkətdədirsə, onun şirkət/VÖEN/rəhbəri əməkhaqqı şirkətini DƏYİŞMİR; əvəzinə aydın xəbərdarlıq çıxır: «ƏMAS: X · e-taxes: Y — fərqli şirkətlər». Rəhbər adının avtomatik düşməsi üçün e-taxes-i də həmin şirkətə keçirmək kifayətdir."
   ],
   "date": "2026-12-09",
-  "page": "https://github.com/Memmed91/ammo-suite-update/releases"
+  "page": "https://github.com/Memmed91/ammo-suite-update/releases",
+  "setup": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.16.52/AMMO-TAX-Setup-31.16.52.exe",
+  "sha256": "5d9869bd9b3866fbfda282e5ee464f51fbc43ce46ed780e9b38689b903e8fd43"
 }
