@@ -8,5 +8,7 @@
     "Düzəliş: proqram açılan kimi Gömrük və ƏMAS portal pəncərələri fonda (gizli) öncədən yüklənir. İndi həmin bölmələrə BİR dəfə vurmaq kifayətdir — hazır səhifə dərhal açılır, 2-ci dəfə vurmağa ehtiyac yoxdur."
   ],
   "date": "2026-12-09",
-  "page": "https://github.com/Memmed91/ammo-suite-update/releases"
+  "page": "https://github.com/Memmed91/ammo-suite-update/releases",
+  "setup": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.16.53/AMMO-TAX-Setup-31.16.53.exe",
+  "sha256": "22fafb13217018fe3d7a98c82229a320dbd24f0fb7a08cfb9118866ea433a29e"
 }
