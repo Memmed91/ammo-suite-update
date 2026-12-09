@@ -1,12 +1,12 @@
 {
-  "version": "31.16.51",
-  "asar": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.16.51/app.asar",
-  "asarSha256": "3e4f181382ebe1952400ccc593629932abce3e2f6dfe4713afbc38301f596ad7",
+  "version": "31.16.52",
+  "asar": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.16.52/app.asar",
+  "asarSha256": "df388a8cf26cd716b58f93a23f6d37aabf9e39c4e598b33a24dca59dd617d8bd",
   "notes": [
-    "AMMO TAX 31.16.51 — ASAN Doldur hədəf məntiqi (aralıq problem düzəldildi). Hədəf aşkarlanması vaxta bağlı idi: e-taxes React forması gec render olanda hədəf «Brauzer (Chrome)»-a düşür və basanda səni xarici Chrome-a aparırdı. İndi: xaricdən (Ctrl+Alt+A hotkey ilə) açılmayıbsa, şirkətə basanda HƏMİŞƏ əvvəlcə açıq AMMO portalındakı forma CANLI yoxlanır (köhnə/boş scan nəzərə alınmır) — forma varsa elə oraya yazılır, yoxdursa yalnız onda brauzerə keçir. «Brauzer (Chrome)» seçimi artıq xarici rejimi məcbur edir; «AMMO portalı» içəriyə yazır."
+    "AMMO TAX 31.16.52 — Əmək Haqqı · «Doldur və hesabla» şirkət qarışması düzəldildi.",
+    "Problem: ƏMAS-dan işəgötürənin (məs. K-DENT) əmək müqavilələri yüklənəndən sonra proqram e-taxes profilini oxuyub şirkət adını/VÖEN-i/rəhbəri e-taxes-də açıq olan BAŞQA şirkətə (məs. TuranGöktel) qaytarırdı — işçilər bir şirkətdən, başlıq başqa şirkətdən qalırdı.",
+    "Düzəliş: ƏMAS-da açıq olan işəgötürən əsas götürülür (əmək müqavilələri oradan gəlir). e-taxes başqa şirkətdədirsə, onun şirkət/VÖEN/rəhbəri əməkhaqqı şirkətini DƏYİŞMİR; əvəzinə aydın xəbərdarlıq çıxır: «ƏMAS: X · e-taxes: Y — fərqli şirkətlər». Rəhbər adının avtomatik düşməsi üçün e-taxes-i də həmin şirkətə keçirmək kifayətdir."
   ],
-  "date": "2026-12-07",
-  "page": "https://github.com/Memmed91/ammo-suite-update/releases",
-  "setup": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.16.51/AMMO-TAX-Setup-31.16.51.exe",
-  "sha256": "f57d5fdcec3fa2f3e17a4de9bd36d7a0d82f3bc75c7f104df242f232ccd61ffd"
+  "date": "2026-12-09",
+  "page": "https://github.com/Memmed91/ammo-suite-update/releases"
 }
