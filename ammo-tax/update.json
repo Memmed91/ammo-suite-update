@@ -1,14 +1,12 @@
 {
-  "version": "31.16.52",
-  "asar": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.16.52/app.asar",
-  "asarSha256": "df388a8cf26cd716b58f93a23f6d37aabf9e39c4e598b33a24dca59dd617d8bd",
+  "version": "31.16.53",
+  "asar": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.16.53/app.asar",
+  "asarSha256": "8f8ae65e2c2fe9a9cf3445f41857ff39f8563514f29282690163aa94b9ab82cd",
   "notes": [
-    "AMMO TAX 31.16.52 — Əmək Haqqı · «Doldur və hesabla» şirkət qarışması düzəldildi.",
-    "Problem: ƏMAS-dan işəgötürənin (məs. K-DENT) əmək müqavilələri yüklənəndən sonra proqram e-taxes profilini oxuyub şirkət adını/VÖEN-i/rəhbəri e-taxes-də açıq olan BAŞQA şirkətə (məs. TuranGöktel) qaytarırdı — işçilər bir şirkətdən, başlıq başqa şirkətdən qalırdı.",
-    "Düzəliş: ƏMAS-da açıq olan işəgötürən əsas götürülür (əmək müqavilələri oradan gəlir). e-taxes başqa şirkətdədirsə, onun şirkət/VÖEN/rəhbəri əməkhaqqı şirkətini DƏYİŞMİR; əvəzinə aydın xəbərdarlıq çıxır: «ƏMAS: X · e-taxes: Y — fərqli şirkətlər». Rəhbər adının avtomatik düşməsi üçün e-taxes-i də həmin şirkətə keçirmək kifayətdir."
+    "AMMO TAX 31.16.53 — Gömrük (e.customs) və ƏMAS (e-social) bir kliklə açılır.",
+    "Problem: e.customs və Əmək Haqqı → ƏMAS bölmələrinə bir dəfə vuranda daxil olmurdu; başqa yerə keçib geri qayıdıb ikinci dəfə vuranda açılırdı (2 klik). Səbəb: bu portal pəncərələri (webview) yalnız klikləyəndə yaradılıb yüklənirdi — ilk klikdə hələ boş olurdu. (e-taxes başlanğıcdan hazır olduğu üçün 1 kliklə açılırdı.)",
+    "Düzəliş: proqram açılan kimi Gömrük və ƏMAS portal pəncərələri fonda (gizli) öncədən yüklənir. İndi həmin bölmələrə BİR dəfə vurmaq kifayətdir — hazır səhifə dərhal açılır, 2-ci dəfə vurmağa ehtiyac yoxdur."
   ],
   "date": "2026-12-09",
-  "page": "https://github.com/Memmed91/ammo-suite-update/releases",
-  "setup": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.16.52/AMMO-TAX-Setup-31.16.52.exe",
-  "sha256": "5d9869bd9b3866fbfda282e5ee464f51fbc43ce46ed780e9b38689b903e8fd43"
+  "page": "https://github.com/Memmed91/ammo-suite-update/releases"
 }
