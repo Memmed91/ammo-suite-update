@@ -1,12 +1,10 @@
 {
-  "version": "31.19.0",
-  "asar": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.19.0/app.asar",
-  "asarSha256": "236bd228c79787461189c54659403c4fd67567d851356a2b9a7846f04c699f98",
+  "version": "31.19.1",
+  "asar": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.19.1/app.asar",
+  "asarSha256": "60269f45a50f79b06e201058eb4b42f600ea2899db4904d771dc589023e90551",
   "notes": [
-    "ÖMV bəyannaməsini hazırla: əvvəlki rübün bəyannaməsi əsasında eyni formatda doldurma, Ərizələr (obyekt qeydiyyatı/ləğvi/dayandırılması) yoxlanışı, müqaviləyə görə icarə sətirlərinin əlavə/çıxarılması"
+    "ÖMV hazırla: əsas — əvvəlki 3 rübün hər birinin ən sonuncu təsdiqlənmiş bəyannaməsi (cari/kameral/dəqiqləşdirilmiş); icarələr avtomatik, birdəfəlik ödənişlər (dividend və s.) seçim ilə"
   ],
   "date": "2026-12-13",
-  "page": "https://github.com/Memmed91/ammo-suite-update/releases",
-  "setup": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.19.0/AMMO-TAX-Setup-31.19.0.exe",
-  "sha256": "ed61964c42c2a06e299bfcd34208df2afe31988453c24a95aabfbada17363c14"
+  "page": "https://github.com/Memmed91/ammo-suite-update/releases"
 }
