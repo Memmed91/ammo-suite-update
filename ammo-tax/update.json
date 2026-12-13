@@ -1,15 +1,13 @@
 {
-  "version": "31.17.0",
-  "asar": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.17.0/app.asar",
-  "asarSha256": "bb4323f7bd2598774d7c17aca614c3ece77114c26db63025ffd641f8bbd3538e",
+  "version": "31.17.1",
+  "asar": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.17.1/app.asar",
+  "asarSha256": "b5c3f702b0889b20a5f94909b55216a960147e9f0fa347ee86c0665add537898",
   "notes": [
-    "Yeni: sol menyuda «Bəyannamələr» bölməsi (aşağı açılan pərdə)",
-    "Mənfəət, ƏDV, Əmlak, Ödəmə mənbəyində tutulan vergi bəyannamələri — e-taxes formaları ilə birəbir (forma, xana kodları, şrift, görünüş)",
-    "Xanalar yazılır, cəmlər və vergi avtomatik hesablanır; qaralamalar yadda qalır və şirkət bazasına sinxron olur",
-    "Torpaq və Gəlir vergisi formaları növbəti versiyada"
+    "Yeni: Bəyannamələr → Gəlir vergisi (fiziki şəxslər, 2025) — e-taxes forması ilə birəbir",
+    "Verginin hesablanması: Hissə 1 (gəlirlər), Hissə 2 (xərclər), Hissə 3 (verginin hesablanması) düymələri",
+    "1223, 1225, 1238, 1240, 1241, 1245, 1246 (20%), 1248 və İcmal avtomatik hesablanır; Əlavə 1 dövrün sonuna qalıq avtomatik",
+    "Zərər illəri (1244.1–1244.3) il xanası düzgün göstərilir"
   ],
   "date": "2026-12-13",
-  "page": "https://github.com/Memmed91/ammo-suite-update/releases",
-  "setup": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.17.0/AMMO-TAX-Setup-31.17.0.exe",
-  "sha256": "7f41e69da840041d84bfd967ec7150ea5308fdeb186d75cb81ddcf4b61c6bf3f"
+  "page": "https://github.com/Memmed91/ammo-suite-update/releases"
 }
