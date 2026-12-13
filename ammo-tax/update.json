@@ -6,5 +6,7 @@
     "ƏDV bəyannaməsini hazırla: satış qaimələri (mal/xidmət/icarə, topdan 301-3), depozitdən daxil olmuş məbləğ (ƏDV×100/18), 307.1 debitor borc, 308 əvəzləşdirmə e-qaimələri, 310 YGB, Kassa əlavə et, Excel"
   ],
   "date": "2026-12-13",
-  "page": "https://github.com/Memmed91/ammo-suite-update/releases"
+  "page": "https://github.com/Memmed91/ammo-suite-update/releases",
+  "setup": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.21.0/AMMO-TAX-Setup-31.21.0.exe",
+  "sha256": "b66a21eeeec430a16752e799a288b5d8700724a902b0cc02271b691f40f620aa"
 }
