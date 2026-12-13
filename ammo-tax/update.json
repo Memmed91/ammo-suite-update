@@ -1,17 +1,13 @@
 {
-  "version": "31.18.1",
-  "asar": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.18.1/app.asar",
-  "asarSha256": "54c05ce63202a7807545a6d8355856f2f5a4e716848170a713544df8981d51cf",
+  "version": "31.18.2",
+  "asar": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.18.2/app.asar",
+  "asarSha256": "cff25c8d5dd611557a506c2b8da2a0434fbb48e479f7a10149051b978007cc1c",
   "notes": [
-    "AMMO TAX 31.18.1 — Mənfəət: bank çıxarışının qruplaşdırılması",
-    "- Bank Excel: bütün əməliyyatlar qruplara bölünür (əmək haqqı, gediş-gəliş, ezamiyyə, DSMF/sığorta, vergi, təchizatçılar, kredit əsas borc/faiz/cərimə, nağdlaşdırma + 1% vergi, komissiyalar, öz hesablar arası)",
-    "- Əvvəlinə qalıq + mədaxil − məxaric = sonuna qalıq — çıxarışdakı qalıqla yoxlanılır (✓)",
-    "- «Qruplara bax» pəncərəsi, «Bank qrupları» və «Bank əməliyyatları» (hər sətirdə qalıq) Excel vərəqləri",
-    "- Qaimə xərcləri: Azərişıq, su, telekom və s. düzgün sətirlərə (böyük hərf / Azərbaycan hərfləri)",
-    "- Vahid bəyannamə: rüb oxunmasa ikinci nömrə ilə yenidən oxunur"
+    "AMMO TAX 31.18.2 — Mənfəət: Əlavə 1 düzəlişi",
+    "- «Əvvəlinə» qalıqlar: əvvəlki ilin təsdiqlənmiş bəyannaməsi yoxdursa — AMMO-da hazırlanmış əvvəlki ilin bəyannaməsindən (eyni VÖEN), o da yoxdursa e-taxes-dəki qaralamadan",
+    "- 1.5 «Daxil olmuşdur»: 804 oxunmursa (e-taxes ƏDV/mənfəət ödəyicisi üçün sadələşdirilmiş qaralamaya icazə vermir) — bank çıxarışlarının daxilolmalarından; cari rüb də daxil",
+    "- Şirkətin adı qaimədən (direktorun adı yox)"
   ],
   "date": "2026-12-13",
-  "page": "https://github.com/Memmed91/ammo-suite-update/releases",
-  "setup": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.18.1/AMMO-TAX-Setup-31.18.1.exe",
-  "sha256": "a41455ba0e2cc5324b2b040bdc671c29ed2d3d141900a64fa2fba1527b409735"
+  "page": "https://github.com/Memmed91/ammo-suite-update/releases"
 }
