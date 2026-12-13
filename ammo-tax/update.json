@@ -1,15 +1,14 @@
 {
-  "version": "31.17.1",
-  "asar": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.17.1/app.asar",
-  "asarSha256": "b5c3f702b0889b20a5f94909b55216a960147e9f0fa347ee86c0665add537898",
+  "version": "31.17.2",
+  "asar": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.17.2/app.asar",
+  "asarSha256": "e4352fa9d7ce19aa62237c6ab05bfdc975cb8b1238e68d2c9840385a3bc2d1d4",
   "notes": [
-    "Yeni: Bəyannamələr → Gəlir vergisi (fiziki şəxslər, 2025) — e-taxes forması ilə birəbir",
-    "Verginin hesablanması: Hissə 1 (gəlirlər), Hissə 2 (xərclər), Hissə 3 (verginin hesablanması) düymələri",
-    "1223, 1225, 1238, 1240, 1241, 1245, 1246 (20%), 1248 və İcmal avtomatik hesablanır; Əlavə 1 dövrün sonuna qalıq avtomatik",
-    "Zərər illəri (1244.1–1244.3) il xanası düzgün göstərilir"
+    "Yeni: Bəyannamələr → Torpaq vergisi (2025) — e-taxes forması ilə birəbir",
+    "Əlavə 1 (kənd təsərrüfatı): kadastr qiymət rayonu, keyfiyyət qrupu, əkin/otlaq seçimi; şərti bal × 0,06 ₼, istifadə olunmayan 2 ₼/100 m²",
+    "Əlavə 2 (sənaye, tikinti, yaşayış və s.): ərazi məntəqəsi üzrə dərəcə (Bakı 10/20, Gəncə-Sumqayıt-Xırdalan-Abşeron 8/16, digər 4/8, kənd 2/4; yaşayış 0,6–0,1), 10 000 m²-dən artıq hissə ikiqat, aylar nəzərə alınır",
+    "600, 611, 612, 615, 616 və İcmal avtomatik hesablanır",
+    "(31.17.1 Gəlir vergisi də daxildir)"
   ],
   "date": "2026-12-13",
-  "page": "https://github.com/Memmed91/ammo-suite-update/releases",
-  "setup": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.17.1/AMMO-TAX-Setup-31.17.1.exe",
-  "sha256": "e76f1090b72f8962766ed2020f8571f5abfc678f696dbd9e61072d99da4e861a"
+  "page": "https://github.com/Memmed91/ammo-suite-update/releases"
 }
