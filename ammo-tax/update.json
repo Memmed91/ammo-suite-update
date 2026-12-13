@@ -11,5 +11,7 @@
     "- Vahid bəyannamə: rüb oxunmasa ikinci nömrə ilə yenidən oxunur"
   ],
   "date": "2026-12-13",
-  "page": "https://github.com/Memmed91/ammo-suite-update/releases"
+  "page": "https://github.com/Memmed91/ammo-suite-update/releases",
+  "setup": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.18.1/AMMO-TAX-Setup-31.18.1.exe",
+  "sha256": "a41455ba0e2cc5324b2b040bdc671c29ed2d3d141900a64fa2fba1527b409735"
 }
