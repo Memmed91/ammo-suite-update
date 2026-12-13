@@ -12,5 +12,7 @@
     "Hər bəyannamədə yuxarı sağda «… bəyannaməsini hazırla» və «… bəyannaməsini doldur»"
   ],
   "date": "2026-12-13",
-  "page": "https://github.com/Memmed91/ammo-suite-update/releases"
+  "page": "https://github.com/Memmed91/ammo-suite-update/releases",
+  "setup": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.17.3/AMMO-TAX-Setup-31.17.3.exe",
+  "sha256": "99c028beacf693ea7d3e52843c6ffe86cf3e69322722f3293a80fd45ce006b33"
 }
