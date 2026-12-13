@@ -1,18 +1,15 @@
 {
-  "version": "31.18.0",
-  "asar": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.18.0/app.asar",
-  "asarSha256": "3f8925bb5de08757ebf406d6b389e53344638b02640eda82ec5ccc90ca84b0e2",
+  "version": "31.18.1",
+  "asar": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.18.1/app.asar",
+  "asarSha256": "54c05ce63202a7807545a6d8355856f2f5a4e716848170a713544df8981d51cf",
   "notes": [
-    "AMMO TAX 31.18.0 — Bəyannamələr: Mənfəət vergisi «Hazırla / Doldur»",
-    "- «Mənfəət vergisi bəyannaməsini hazırla»: e-taxes-dən satış/alış qaimələri, aktlar, vahid bəyannamələr (rüb üzrə son təsdiqlənmiş), ÖMV, əvvəlki ilin mənfəət bəyannaməsi, 804 (4 rüb), torpaq/əmlak vergisi; gömrük — invoys dəyəri",
-    "- Gəlir: mal → 200.1.2, xidmət → 200.2 (iaşə → 200.2.2), kassa/POS Excel → 200.1.1 / 200.1.1.2",
-    "- Xərc: 221.1.1/221.1.2 (əcnəbi/yerli), 221.2, icarə hüquqi/fiziki, enerji, qaz, yanacaq, su, rabitə, mühafizə, bank, ezamiyyə, amortizasiya (VM 114.3), 233.x",
-    "- Meyar: dövriyyəyə görə Mikro/Kiçik; VM 106.1.20 güzəşti; keçmiş illərin zərəri 240.1-240.5",
-    "- «Bank Excel-lərini əlavə et», «Excel-i yüklə» (bölgü), kassa/POS bildirişi",
-    "- «Mənfəət vergisi bəyannaməsini doldur»: e-taxes-də açıq bəyannaməni doldurur (Ümumi məlumat daxil)"
+    "AMMO TAX 31.18.1 — Mənfəət: bank çıxarışının qruplaşdırılması",
+    "- Bank Excel: bütün əməliyyatlar qruplara bölünür (əmək haqqı, gediş-gəliş, ezamiyyə, DSMF/sığorta, vergi, təchizatçılar, kredit əsas borc/faiz/cərimə, nağdlaşdırma + 1% vergi, komissiyalar, öz hesablar arası)",
+    "- Əvvəlinə qalıq + mədaxil − məxaric = sonuna qalıq — çıxarışdakı qalıqla yoxlanılır (✓)",
+    "- «Qruplara bax» pəncərəsi, «Bank qrupları» və «Bank əməliyyatları» (hər sətirdə qalıq) Excel vərəqləri",
+    "- Qaimə xərcləri: Azərişıq, su, telekom və s. düzgün sətirlərə (böyük hərf / Azərbaycan hərfləri)",
+    "- Vahid bəyannamə: rüb oxunmasa ikinci nömrə ilə yenidən oxunur"
   ],
   "date": "2026-12-13",
-  "page": "https://github.com/Memmed91/ammo-suite-update/releases",
-  "setup": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.18.0/AMMO-TAX-Setup-31.18.0.exe",
-  "sha256": "8d67bbc4b15d51b55112460d5b214b12dd9abd492f29a5968f890f965fe2eb3c"
+  "page": "https://github.com/Memmed91/ammo-suite-update/releases"
 }
