@@ -9,5 +9,7 @@
     "- Şirkətin adı qaimədən (direktorun adı yox)"
   ],
   "date": "2026-12-13",
-  "page": "https://github.com/Memmed91/ammo-suite-update/releases"
+  "page": "https://github.com/Memmed91/ammo-suite-update/releases",
+  "setup": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.18.2/AMMO-TAX-Setup-31.18.2.exe",
+  "sha256": "085ef790ef03aa2c558f4ff6a12f84caf929e39514a039ca78d4a4c112f4c848"
 }
