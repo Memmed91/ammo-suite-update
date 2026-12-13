@@ -1,16 +1,16 @@
 {
-  "version": "31.17.2",
-  "asar": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.17.2/app.asar",
-  "asarSha256": "e4352fa9d7ce19aa62237c6ab05bfdc975cb8b1238e68d2c9840385a3bc2d1d4",
+  "version": "31.17.3",
+  "asar": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.17.3/app.asar",
+  "asarSha256": "6a79cc49393a5dce587777e56bbc162f09410a6237e9aa5c02d0af26a39c38ea",
   "notes": [
-    "Yeni: Bəyannamələr → Torpaq vergisi (2025) — e-taxes forması ilə birəbir",
-    "Əlavə 1 (kənd təsərrüfatı): kadastr qiymət rayonu, keyfiyyət qrupu, əkin/otlaq seçimi; şərti bal × 0,06 ₼, istifadə olunmayan 2 ₼/100 m²",
-    "Əlavə 2 (sənaye, tikinti, yaşayış və s.): ərazi məntəqəsi üzrə dərəcə (Bakı 10/20, Gəncə-Sumqayıt-Xırdalan-Abşeron 8/16, digər 4/8, kənd 2/4; yaşayış 0,6–0,1), 10 000 m²-dən artıq hissə ikiqat, aylar nəzərə alınır",
-    "600, 611, 612, 615, 616 və İcmal avtomatik hesablanır",
-    "(31.17.1 Gəlir vergisi də daxildir)"
+    "Bəyannamələr 2026 qaydalarına uyğunlaşdırıldı (DVX-nin 06.04.2026 tarixli yeni redaksiyası, rəsmi formalar və tərtib qaydaları)",
+    "ƏDV: 302/303 xüsusi çəki %, 305 və 306 sütun cəmləri, 308 (18%) və 309 (20%), 317 = 308+309+310+311+312+316 / ƏDV 308+309+310+312−313−315",
+    "Mənfəət: 200.1.1.2 və 200.2.2.1 (POS-terminal), 233.3.1 sətirləri",
+    "Gəlir: 1203.2.1, 1203.2.2, 1224-6, 1226.17; 1223, 1224, 1238 sütunlar üzrə; 2026-dan 1241 = 1225 − 1240; qeyri-sahibkarlıq 14%",
+    "Torpaq: 615.14 (VM 207.3-1)",
+    "Əmlak: «Müəssisə il ərzində yarandığı halda» — 503, 507, 509.2, 511.2",
+    "Hər bəyannamədə yuxarı sağda «… bəyannaməsini hazırla» və «… bəyannaməsini doldur»"
   ],
   "date": "2026-12-13",
-  "page": "https://github.com/Memmed91/ammo-suite-update/releases",
-  "setup": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.17.2/AMMO-TAX-Setup-31.17.2.exe",
-  "sha256": "7a6cb61cf9ba2a47bcfae54c61f5802f362828f6f66b75bf520a27b167de1769"
+  "page": "https://github.com/Memmed91/ammo-suite-update/releases"
 }
