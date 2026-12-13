@@ -6,5 +6,7 @@
     "ÖMV bəyannaməsini hazırla: əvvəlki rübün bəyannaməsi əsasında eyni formatda doldurma, Ərizələr (obyekt qeydiyyatı/ləğvi/dayandırılması) yoxlanışı, müqaviləyə görə icarə sətirlərinin əlavə/çıxarılması"
   ],
   "date": "2026-12-13",
-  "page": "https://github.com/Memmed91/ammo-suite-update/releases"
+  "page": "https://github.com/Memmed91/ammo-suite-update/releases",
+  "setup": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.19.0/AMMO-TAX-Setup-31.19.0.exe",
+  "sha256": "ed61964c42c2a06e299bfcd34208df2afe31988453c24a95aabfbada17363c14"
 }
