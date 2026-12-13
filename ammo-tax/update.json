@@ -10,5 +10,7 @@
     "(31.17.1 Gəlir vergisi də daxildir)"
   ],
   "date": "2026-12-13",
-  "page": "https://github.com/Memmed91/ammo-suite-update/releases"
+  "page": "https://github.com/Memmed91/ammo-suite-update/releases",
+  "setup": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.17.2/AMMO-TAX-Setup-31.17.2.exe",
+  "sha256": "7a6cb61cf9ba2a47bcfae54c61f5802f362828f6f66b75bf520a27b167de1769"
 }
