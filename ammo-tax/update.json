@@ -1,14 +1,13 @@
 {
-  "version": "31.16.53",
-  "asar": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.16.53/app.asar",
-  "asarSha256": "8f8ae65e2c2fe9a9cf3445f41857ff39f8563514f29282690163aa94b9ab82cd",
+  "version": "31.17.0",
+  "asar": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.17.0/app.asar",
+  "asarSha256": "bb4323f7bd2598774d7c17aca614c3ece77114c26db63025ffd641f8bbd3538e",
   "notes": [
-    "AMMO TAX 31.16.53 — Gömrük (e.customs) və ƏMAS (e-social) bir kliklə açılır.",
-    "Problem: e.customs və Əmək Haqqı → ƏMAS bölmələrinə bir dəfə vuranda daxil olmurdu; başqa yerə keçib geri qayıdıb ikinci dəfə vuranda açılırdı (2 klik). Səbəb: bu portal pəncərələri (webview) yalnız klikləyəndə yaradılıb yüklənirdi — ilk klikdə hələ boş olurdu. (e-taxes başlanğıcdan hazır olduğu üçün 1 kliklə açılırdı.)",
-    "Düzəliş: proqram açılan kimi Gömrük və ƏMAS portal pəncərələri fonda (gizli) öncədən yüklənir. İndi həmin bölmələrə BİR dəfə vurmaq kifayətdir — hazır səhifə dərhal açılır, 2-ci dəfə vurmağa ehtiyac yoxdur."
+    "Yeni: sol menyuda «Bəyannamələr» bölməsi (aşağı açılan pərdə)",
+    "Mənfəət, ƏDV, Əmlak, Ödəmə mənbəyində tutulan vergi bəyannamələri — e-taxes formaları ilə birəbir (forma, xana kodları, şrift, görünüş)",
+    "Xanalar yazılır, cəmlər və vergi avtomatik hesablanır; qaralamalar yadda qalır və şirkət bazasına sinxron olur",
+    "Torpaq və Gəlir vergisi formaları növbəti versiyada"
   ],
-  "date": "2026-12-09",
-  "page": "https://github.com/Memmed91/ammo-suite-update/releases",
-  "setup": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.16.53/AMMO-TAX-Setup-31.16.53.exe",
-  "sha256": "22fafb13217018fe3d7a98c82229a320dbd24f0fb7a08cfb9118866ea433a29e"
+  "date": "2026-12-13",
+  "page": "https://github.com/Memmed91/ammo-suite-update/releases"
 }
