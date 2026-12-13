@@ -6,5 +6,7 @@
     "ÖMV hazırla: əsas — əvvəlki 3 rübün hər birinin ən sonuncu təsdiqlənmiş bəyannaməsi (cari/kameral/dəqiqləşdirilmiş); icarələr avtomatik, birdəfəlik ödənişlər (dividend və s.) seçim ilə"
   ],
   "date": "2026-12-13",
-  "page": "https://github.com/Memmed91/ammo-suite-update/releases"
+  "page": "https://github.com/Memmed91/ammo-suite-update/releases",
+  "setup": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.19.1/AMMO-TAX-Setup-31.19.1.exe",
+  "sha256": "3c81839bfc9dae4860c174108c2de3a0d2c37f9a7be6c9bfc861aff0bdaf15f4"
 }
