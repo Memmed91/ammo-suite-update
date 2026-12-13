@@ -12,5 +12,7 @@
     "- «Mənfəət vergisi bəyannaməsini doldur»: e-taxes-də açıq bəyannaməni doldurur (Ümumi məlumat daxil)"
   ],
   "date": "2026-12-13",
-  "page": "https://github.com/Memmed91/ammo-suite-update/releases"
+  "page": "https://github.com/Memmed91/ammo-suite-update/releases",
+  "setup": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.18.0/AMMO-TAX-Setup-31.18.0.exe",
+  "sha256": "8d67bbc4b15d51b55112460d5b214b12dd9abd492f29a5968f890f965fe2eb3c"
 }
