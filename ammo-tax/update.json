@@ -9,5 +9,7 @@
     "Torpaq və Gəlir vergisi formaları növbəti versiyada"
   ],
   "date": "2026-12-13",
-  "page": "https://github.com/Memmed91/ammo-suite-update/releases"
+  "page": "https://github.com/Memmed91/ammo-suite-update/releases",
+  "setup": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.17.0/AMMO-TAX-Setup-31.17.0.exe",
+  "sha256": "7f41e69da840041d84bfd967ec7150ea5308fdeb186d75cb81ddcf4b61c6bf3f"
 }
