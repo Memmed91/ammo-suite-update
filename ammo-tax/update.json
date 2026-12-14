@@ -1,12 +1,10 @@
 {
-  "version": "31.21.0",
-  "asar": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.21.0/app.asar",
-  "asarSha256": "54fb1bd96d98c83badd5786c50b0602da3005dd23aa3e570b64f6bf513c6d722",
+  "version": "31.21.1",
+  "asar": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.21.1/app.asar",
+  "asarSha256": "018a6142d2bc68d1f433dc0388bc1d9e7925d236bc348456693c3fd4f4f11229",
   "notes": [
-    "ƏDV bəyannaməsini hazırla: satış qaimələri (mal/xidmət/icarə, topdan 301-3), depozitdən daxil olmuş məbləğ (ƏDV×100/18), 307.1 debitor borc, 308 əvəzləşdirmə e-qaimələri, 310 YGB, Kassa əlavə et, Excel"
+    "ƏDV bəyannaməsi: Əlavə 1 — «Əldə edilmiş YGB-lər» və «Əvəzləşdirmə üçün elektron qaimələr» addımları e-taxes-dəki kimi (sol menyuda, seriya/nömrə/tarix/VÖEN/məbləğ/ƏDV/ödənilmiş məbləğ, CƏMİ sətirləri 308/314/316 və 310); YGB-lər e-taxes-in öz «YGB seç» siyahısından oxunur, YGB varsa kart avtomatik işarələnir; 308/310 Əlavə 1-dən avtomatik yığılır."
   ],
-  "date": "2026-12-13",
-  "page": "https://github.com/Memmed91/ammo-suite-update/releases",
-  "setup": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.21.0/AMMO-TAX-Setup-31.21.0.exe",
-  "sha256": "b66a21eeeec430a16752e799a288b5d8700724a902b0cc02271b691f40f620aa"
+  "date": "2026-12-14",
+  "page": "https://github.com/Memmed91/ammo-suite-update/releases"
 }
