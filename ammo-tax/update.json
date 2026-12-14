@@ -6,5 +6,7 @@
     "ƏDV bəyannaməsi: Əlavə 1 — «Əldə edilmiş YGB-lər» və «Əvəzləşdirmə üçün elektron qaimələr» addımları e-taxes-dəki kimi (sol menyuda, seriya/nömrə/tarix/VÖEN/məbləğ/ƏDV/ödənilmiş məbləğ, CƏMİ sətirləri 308/314/316 və 310); YGB-lər e-taxes-in öz «YGB seç» siyahısından oxunur, YGB varsa kart avtomatik işarələnir; 308/310 Əlavə 1-dən avtomatik yığılır."
   ],
   "date": "2026-12-14",
-  "page": "https://github.com/Memmed91/ammo-suite-update/releases"
+  "page": "https://github.com/Memmed91/ammo-suite-update/releases",
+  "setup": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.21.1/AMMO-TAX-Setup-31.21.1.exe",
+  "sha256": "94711c410109a79e965cd5e6a5767d8106007834e27ebf388072e77098b11199"
 }
