@@ -1,12 +1,14 @@
 {
-  "version": "31.21.1",
-  "asar": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.21.1/app.asar",
-  "asarSha256": "018a6142d2bc68d1f433dc0388bc1d9e7925d236bc348456693c3fd4f4f11229",
+  "version": "31.22.2",
+  "asar": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.22.2/app.asar",
+  "asarSha256": "4b854e57aa45a65a101d56e25c4bda0d7f11e20f9ccd06f26a14974de266a6d1",
   "notes": [
-    "ƏDV bəyannaməsi: Əlavə 1 — «Əldə edilmiş YGB-lər» və «Əvəzləşdirmə üçün elektron qaimələr» addımları e-taxes-dəki kimi (sol menyuda, seriya/nömrə/tarix/VÖEN/məbləğ/ƏDV/ödənilmiş məbləğ, CƏMİ sətirləri 308/314/316 və 310); YGB-lər e-taxes-in öz «YGB seç» siyahısından oxunur, YGB varsa kart avtomatik işarələnir; 308/310 Əlavə 1-dən avtomatik yığılır."
+    "AMMO TAX 31.22.2",
+    "- «Əlavə et» düyməsi düzəldi (şirkət əlavə etmə)",
+    "- Giriş şirkət-kilidi: başqa şirkətin işçisi bu kompüterə girə bilmir (admin hər yerə girir)",
+    "- Giriş ekranında «Lisenziya açarını daxil et / dəyiş» düyməsi",
+    "- Təhlükəsizlik və daxili təkmilləşdirmələr"
   ],
-  "date": "2026-12-14",
-  "page": "https://github.com/Memmed91/ammo-suite-update/releases",
-  "setup": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.21.1/AMMO-TAX-Setup-31.21.1.exe",
-  "sha256": "94711c410109a79e965cd5e6a5767d8106007834e27ebf388072e77098b11199"
+  "date": "2026-12-15",
+  "page": "https://github.com/Memmed91/ammo-suite-update/releases"
 }
