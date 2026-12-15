@@ -10,5 +10,7 @@
     "- Təhlükəsizlik və daxili təkmilləşdirmələr"
   ],
   "date": "2026-12-15",
-  "page": "https://github.com/Memmed91/ammo-suite-update/releases"
+  "page": "https://github.com/Memmed91/ammo-suite-update/releases",
+  "setup": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.22.2/AMMO-TAX-Setup-31.22.2.exe",
+  "sha256": "684100a3c1b1d727470c75283d3f7399d6326e30d24c303630ab2cc75c4cb43b"
 }
