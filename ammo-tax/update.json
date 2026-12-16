@@ -1,16 +1,13 @@
 {
-  "version": "31.22.2",
-  "asar": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.22.2/app.asar",
-  "asarSha256": "4b854e57aa45a65a101d56e25c4bda0d7f11e20f9ccd06f26a14974de266a6d1",
+  "version": "31.22.3",
+  "asar": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.22.3/app.asar",
+  "asarSha256": "63541bbd490015f28ec5c28818d3cd61f9995ce33f66f4e8b73fd375607dab50",
   "notes": [
-    "AMMO TAX 31.22.2",
-    "- «Əlavə et» düyməsi düzəldi (şirkət əlavə etmə)",
-    "- Giriş şirkət-kilidi: başqa şirkətin işçisi bu kompüterə girə bilmir (admin hər yerə girir)",
-    "- Giriş ekranında «Lisenziya açarını daxil et / dəyiş» düyməsi",
-    "- Təhlükəsizlik və daxili təkmilləşdirmələr"
+    "AMMO TAX 31.22.3",
+    "- Mədən vergisi bəyannaməsi əlavə edildi",
+    "- Hasilatın həcmini yazırsan — vergi, cəm (721) və ödəniləcək məbləğ (723) avtomatik hesablanır",
+    "- Hazır həcmlər e-taxes-ə açıq bəyannaməyə bir kliklə köçürülür"
   ],
-  "date": "2026-12-15",
-  "page": "https://github.com/Memmed91/ammo-suite-update/releases",
-  "setup": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.22.2/AMMO-TAX-Setup-31.22.2.exe",
-  "sha256": "684100a3c1b1d727470c75283d3f7399d6326e30d24c303630ab2cc75c4cb43b"
+  "date": "2026-12-16",
+  "page": "https://github.com/Memmed91/ammo-suite-update/releases"
 }
