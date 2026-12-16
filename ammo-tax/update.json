@@ -9,5 +9,7 @@
     "- Hazır həcmlər e-taxes-ə açıq bəyannaməyə bir kliklə köçürülür"
   ],
   "date": "2026-12-16",
-  "page": "https://github.com/Memmed91/ammo-suite-update/releases"
+  "page": "https://github.com/Memmed91/ammo-suite-update/releases",
+  "setup": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.22.3/AMMO-TAX-Setup-31.22.3.exe",
+  "sha256": "809d0c898937fb703209259b7c3eaefd0f1f34cf60b8ab0e45e4d892b27c7b05"
 }
