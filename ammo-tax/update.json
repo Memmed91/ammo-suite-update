@@ -9,5 +9,7 @@
     "- İndi hər ikisi düzgün açılır; Aksizdə Əlavə 1-4 (GS1) tam işləkdir"
   ],
   "date": "2026-12-16",
-  "page": "https://github.com/Memmed91/ammo-suite-update/releases"
+  "page": "https://github.com/Memmed91/ammo-suite-update/releases",
+  "setup": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.22.8/AMMO-TAX-Setup-31.22.8.exe",
+  "sha256": "4e4ae3660221f12f4ba11394da1e4cc09b16ace7fdf3295ae83b6ee710515ad1"
 }
