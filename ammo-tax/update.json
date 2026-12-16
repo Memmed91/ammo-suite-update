@@ -1,16 +1,13 @@
 {
-  "version": "31.22.7",
-  "asar": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.22.7/app.asar",
-  "asarSha256": "109dcc9c1481ba2d9ff35c923e46587b010c3b5057b5128008ba838934039a03",
+  "version": "31.22.8",
+  "asar": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.22.8/app.asar",
+  "asarSha256": "3467d8c906f4cd6682124ea3086595ead7fa1dcedd775a1bded95c2d5206ffc2",
   "notes": [
-    "AMMO TAX 31.22.7",
-    "- Aksiz bəyannaməsi TAM quruldu: 7 addım, e-taxes 2026.2 strukturu ilə birəbir",
-    "- Əlavə 1 (neft istehsal+əvəzləşdirmə), Əlavə 2 (markalar), Əlavə 3 (içki/tütün/qəlyan — GS1 kodu ilə məhsul-məhsul), Əlavə 4 (əvəzləşdirmə YGB/qaimə)",
-    "- Məhsulları Sətrin kodu (402.x və s.) ilə əlavə edirsən → 401/402/403/406/408 və 410-412 hesablama səhifəsinə avtomatik yığılır → 409 cəm, 418 büdcəyə avtomatik",
-    "- Mədən və Şəxsi hesab (rüblük) əvvəlki kimi qalır"
+    "AMMO TAX 31.22.8",
+    "- Mədən vergisi və Aksiz bəyannamələrinin açılmaması düzəldildi",
+    "- Səbəb: şablonlarda ikon (svg) xəritəsi çatışmırdı (Mədən boş açılırdı) və Aksiz faylının adı tiplə uyğun deyildi (excise)",
+    "- İndi hər ikisi düzgün açılır; Aksizdə Əlavə 1-4 (GS1) tam işləkdir"
   ],
   "date": "2026-12-16",
-  "page": "https://github.com/Memmed91/ammo-suite-update/releases",
-  "setup": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.22.7/AMMO-TAX-Setup-31.22.7.exe",
-  "sha256": "5749e3531b5edf1efcd4be361cb17f00c9f24a055b57be984c4bb0e991768dce"
+  "page": "https://github.com/Memmed91/ammo-suite-update/releases"
 }
