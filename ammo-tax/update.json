@@ -8,5 +8,7 @@
     "- Aktlar: «Ləğvdən imtina edildi» və «Əlavə təsdiqləndi» aktları da avtomatik daxil edilir"
   ],
   "date": "2026-12-16",
-  "page": "https://github.com/Memmed91/ammo-suite-update/releases"
+  "page": "https://github.com/Memmed91/ammo-suite-update/releases",
+  "setup": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.22.4/AMMO-TAX-Setup-31.22.4.exe",
+  "sha256": "0f66fa801d3948eae7cf746a88938cf13dbf4739ee1d4627e4ffddcb43d8be70"
 }
