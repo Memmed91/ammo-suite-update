@@ -1,15 +1,12 @@
 {
-  "version": "31.22.3",
-  "asar": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.22.3/app.asar",
-  "asarSha256": "63541bbd490015f28ec5c28818d3cd61f9995ce33f66f4e8b73fd375607dab50",
+  "version": "31.22.4",
+  "asar": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.22.4/app.asar",
+  "asarSha256": "212153c3049aa55b6c2d813d1b88a1be1c929a4a0f514311b65206b8575fe569",
   "notes": [
-    "AMMO TAX 31.22.3",
-    "- Mədən vergisi bəyannaməsi əlavə edildi",
-    "- Hasilatın həcmini yazırsan — vergi, cəm (721) və ödəniləcək məbləğ (723) avtomatik hesablanır",
-    "- Hazır həcmlər e-taxes-ə açıq bəyannaməyə bir kliklə köçürülür"
+    "AMMO TAX 31.22.4",
+    "- Elektron Qaimələr: «Düzəlişdən imtina / Təsdiqləndi» və «Ləğvdən imtina / Təsdiqləndi» statuslu qaimələr artıq itmir — nəticə e-taxes ilə birəbir eynidir",
+    "- Aktlar: «Ləğvdən imtina edildi» və «Əlavə təsdiqləndi» aktları da avtomatik daxil edilir"
   ],
   "date": "2026-12-16",
-  "page": "https://github.com/Memmed91/ammo-suite-update/releases",
-  "setup": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.22.3/AMMO-TAX-Setup-31.22.3.exe",
-  "sha256": "809d0c898937fb703209259b7c3eaefd0f1f34cf60b8ab0e45e4d892b27c7b05"
+  "page": "https://github.com/Memmed91/ammo-suite-update/releases"
 }
