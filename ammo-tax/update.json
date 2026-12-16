@@ -10,5 +10,7 @@
     "- Mədən və Şəxsi hesab (rüblük) əvvəlki kimi qalır"
   ],
   "date": "2026-12-16",
-  "page": "https://github.com/Memmed91/ammo-suite-update/releases"
+  "page": "https://github.com/Memmed91/ammo-suite-update/releases",
+  "setup": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.22.7/AMMO-TAX-Setup-31.22.7.exe",
+  "sha256": "5749e3531b5edf1efcd4be361cb17f00c9f24a055b57be984c4bb0e991768dce"
 }
