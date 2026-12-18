@@ -9,5 +9,7 @@
     "- 31.22.15-in 0 dərəcə sertifikatları (Əlavə 8) + Əlavə 4 maddəsi də daxildir"
   ],
   "date": "2026-12-18",
-  "page": "https://github.com/Memmed91/ammo-suite-update/releases"
+  "page": "https://github.com/Memmed91/ammo-suite-update/releases",
+  "setup": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.22.16/AMMO-TAX-Setup-31.22.16.exe",
+  "sha256": "8cd04524409ec35d3fc42b4cee45f329b9e0ffd727c2d58b77ae00361d3216d6"
 }
