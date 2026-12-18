@@ -1,9 +1,12 @@
 {
-  "version": "31.22.20",
-  "asar": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.22.20/app.asar",
-  "asarSha256": "d25209859da2033c99677329e2cb54832b550a953d81502265001ad46553bd88",
+  "version": "31.22.21",
+  "asar": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.22.21/app.asar",
+  "asarSha256": "1ff858eef84138fc9ce9c6f610747b49189b5f6895c184077d236ee7b8f047fc",
   "notes": [
-    "AMMO TAX 31.22.20",
+    "AMMO TAX 31.22.21",
+    "- Sürücü gəliri: Musaya 75 ₼ ayın 1-ci və 2-ci hesabatında (Excel) AVTOMATİK tutulur (patron payından), 3-cü və sonrakılarda tutulmur; ayda 2 dəfədən çox olmaz; eyni hesabatda təkrar tutulmur; ✕ ilə ləğv edilən avtomatik tutma geri qayıtmır; keçmiş hesabatlar dəyişdirilmir (19.12.2026-dan)",
+    "- Direktor hesabatı PDF «Bu ay ödənişlər»: «Bu hesabatda cəmi» yalnız bu hesabatın ödənişi ilə — əvvəlki hesabatda verilən 75 ₼ təkrar toplanmır (əvvəl 79,91 + 75 = 154,91 göstərirdi)",
+    "- ƏDV Əlavə 1: Gömrük Komitəsinin xidmət qaimələrinə depozitdən ödənişlər (avans da) qaimələrə bağlanır → 3 qaimə, 27,00 ₼",
     "- Əlavə 1: əvvəlki aylarda ödənilib əvəzləşdirilməyən qaimələr YALNIZ son 3 ay üzrə, ƏDV-si tam ödənib və heç bir bəyannamədə əvəzləşdirilməyibsə (≥ 1 ₼) əlavə olunur (31.22.19-da 18 ayın qəpik qalıqları da düşürdü → 143 min). 3 aydan köhnələr yalnız «yoxlayın» qeydində göstərilir",
     "- «Doldur» — Əlavə 3 «Daxil olmuş məbləğ» sütunu artıq e-taxes-ə yazılır (əvvəl sütun başlığı ayrı cədvəldə olduğu üçün tanınmırdı → 305 ƏDV və 326 «Büdcəyə ödənilməlidir» 0 çıxırdı)",
     "- «Doldur» — debitor: 307.1 rəqəmləri artıq səhvən 307-1.1 / 307-1.2 (01.01.2020-yə olan borclar) sətirlərinə yazılmır (xəta bundan idi)",
@@ -13,7 +16,5 @@
     "- Yoxlama (BIOTECHFUEL, noyabr 2026): 308 = 137 508,07 / 24 751,47; 305 ƏDV 90 525,60; 326 = 65 774,13"
   ],
   "date": "2026-12-18",
-  "page": "https://github.com/Memmed91/ammo-suite-update/releases",
-  "setup": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.22.20/AMMO-TAX-Setup-31.22.20.exe",
-  "sha256": "8a44270287a105d27d66b0b21b6b5248ec5a1d571ff1086e740b0068bbec1739"
+  "page": "https://github.com/Memmed91/ammo-suite-update/releases"
 }
