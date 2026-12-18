@@ -1,9 +1,13 @@
 {
-  "version": "31.22.21",
-  "asar": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.22.21/app.asar",
-  "asarSha256": "1ff858eef84138fc9ce9c6f610747b49189b5f6895c184077d236ee7b8f047fc",
+  "version": "31.22.23",
+  "asar": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.22.23/app.asar",
+  "asarSha256": "bc7ea272ef00aca39e9f492ac495250d161ad14f630c8f336e44752fd6a45c03",
   "notes": [
-    "AMMO TAX 31.22.21",
+    "AMMO TAX 31.22.23",
+    "- ƏDV Əlavə 1 (308): bu ay depozitdən ödənilən, amma 18 aydan KÖHNƏ qaimələr də tapılıb əlavə olunur (məs. 2023-cü il qaiməsi); köhnə bəyannamələrdə əvəzləşmiş hissəsi çıxılır",
+    "- ƏDV Əlavə 1: e-taxes-in konkret qaiməyə bağladığı ödəniş qaimənin ƏDV-sindən çoxdursa, artıq hissə başqa (ödənilməmiş) qaimələrə yazılmır — «ARTIQ ÖDƏNİŞ» xəbərdarlığı verilir",
+    "- ƏDV Əlavə 1: «Ödənilmiş ümumi məbləğ» qaimə dəyərinə ən yaxın düzgün məbləğ (məs. 1 688,13, əvvəl 1 688,11); «Ümumi məbləğ / ƏDV» cəmi e-taxes kimi dəqiq (4 rəqəmli) dəyərlərdən",
+    "- ƏDV bəyannaməsi: «ƏDV bəyannaməsini hazırla» (və e-taxes-ə qoşulan digər düymələr) eyni sessiyada 2-ci dəfə basılanda «GUEST_VIEW_MANAGER_CALL … Script failed to execute» xətası verirdi — düzəldildi (köməkçi skript versiya yoxlaması + təhlükəsiz yükləmə)",
     "- Sürücü gəliri: Musaya 75 ₼ ayın 1-ci və 2-ci hesabatında (Excel) AVTOMATİK tutulur (patron payından), 3-cü və sonrakılarda tutulmur; ayda 2 dəfədən çox olmaz; eyni hesabatda təkrar tutulmur; ✕ ilə ləğv edilən avtomatik tutma geri qayıtmır; keçmiş hesabatlar dəyişdirilmir (19.12.2026-dan)",
     "- Direktor hesabatı PDF «Bu ay ödənişlər»: «Bu hesabatda cəmi» yalnız bu hesabatın ödənişi ilə — əvvəlki hesabatda verilən 75 ₼ təkrar toplanmır (əvvəl 79,91 + 75 = 154,91 göstərirdi)",
     "- ƏDV Əlavə 1: Gömrük Komitəsinin xidmət qaimələrinə depozitdən ödənişlər (avans da) qaimələrə bağlanır → 3 qaimə, 27,00 ₼",
@@ -16,7 +20,5 @@
     "- Yoxlama (BIOTECHFUEL, noyabr 2026): 308 = 137 508,07 / 24 751,47; 305 ƏDV 90 525,60; 326 = 65 774,13"
   ],
   "date": "2026-12-18",
-  "page": "https://github.com/Memmed91/ammo-suite-update/releases",
-  "setup": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.22.21/AMMO-TAX-Setup-31.22.21.exe",
-  "sha256": "c1db5bd9215774c91c9499cbc44d32375ff8a60eb837f82c97a5a0a141ba2e65"
+  "page": "https://github.com/Memmed91/ammo-suite-update/releases"
 }
