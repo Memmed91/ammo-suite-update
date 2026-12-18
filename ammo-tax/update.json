@@ -16,5 +16,7 @@
     "- Yoxlama (BIOTECHFUEL, noyabr 2026): 308 = 137 508,07 / 24 751,47; 305 ƏDV 90 525,60; 326 = 65 774,13"
   ],
   "date": "2026-12-18",
-  "page": "https://github.com/Memmed91/ammo-suite-update/releases"
+  "page": "https://github.com/Memmed91/ammo-suite-update/releases",
+  "setup": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.22.21/AMMO-TAX-Setup-31.22.21.exe",
+  "sha256": "c1db5bd9215774c91c9499cbc44d32375ff8a60eb837f82c97a5a0a141ba2e65"
 }
