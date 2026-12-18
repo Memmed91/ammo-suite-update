@@ -9,5 +9,7 @@
     "- Əvvəlki düzəlişlər (31.22.9–11) daxildir: 0 dərəcə satış (302/305), geniş cədvəllərdə üfüqi scroll, Bağla(X) və Doldur"
   ],
   "date": "2026-12-18",
-  "page": "https://github.com/Memmed91/ammo-suite-update/releases"
+  "page": "https://github.com/Memmed91/ammo-suite-update/releases",
+  "setup": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.22.12/AMMO-TAX-Setup-31.22.12.exe",
+  "sha256": "6915b9ec42e289dcc979a0d8b6511d39ceadc038b75cc416ca7a658caa76f7b1"
 }
