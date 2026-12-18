@@ -1,15 +1,13 @@
 {
-  "version": "31.22.8",
-  "asar": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.22.8/app.asar",
-  "asarSha256": "3467d8c906f4cd6682124ea3086595ead7fa1dcedd775a1bded95c2d5206ffc2",
+  "version": "31.22.12",
+  "asar": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.22.12/app.asar",
+  "asarSha256": "19a9987096338de5f0483b1f316d479b87af8ec66829fa6e84870021144bbee1",
   "notes": [
-    "AMMO TAX 31.22.8",
-    "- Mədən vergisi və Aksiz bəyannamələrinin açılmaması düzəldildi",
-    "- Səbəb: şablonlarda ikon (svg) xəritəsi çatışmırdı (Mədən boş açılırdı) və Aksiz faylının adı tiplə uyğun deyildi (excise)",
-    "- İndi hər ikisi düzgün açılır; Aksizdə Əlavə 1-4 (GS1) tam işləkdir"
+    "AMMO TAX 31.22.12",
+    "- ƏDV bəyannaməsinin yuxarı zolağına \"Bank əlavə et\" və \"ƏDV depozit əlavə et\" düymələri əlavə edildi",
+    "- Depozit \"Hazırla\"da son 18 ayı avtomatik çəkir; fərq olanda dəqiq çıxarışı əl ilə yükləmək mümkündür",
+    "- Əvvəlki düzəlişlər (31.22.9–11) daxildir: 0 dərəcə satış (302/305), geniş cədvəllərdə üfüqi scroll, Bağla(X) və Doldur"
   ],
-  "date": "2026-12-16",
-  "page": "https://github.com/Memmed91/ammo-suite-update/releases",
-  "setup": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.22.8/AMMO-TAX-Setup-31.22.8.exe",
-  "sha256": "4e4ae3660221f12f4ba11394da1e4cc09b16ace7fdf3295ae83b6ee710515ad1"
+  "date": "2026-12-18",
+  "page": "https://github.com/Memmed91/ammo-suite-update/releases"
 }
