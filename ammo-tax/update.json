@@ -1,15 +1,17 @@
 {
-  "version": "31.22.16",
-  "asar": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.22.16/app.asar",
-  "asarSha256": "ddf3e3213043c5302580ef92306799627d12c954b745fbc675d4e0bfd08b8584",
+  "version": "31.22.20",
+  "asar": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.22.20/app.asar",
+  "asarSha256": "d25209859da2033c99677329e2cb54832b550a953d81502265001ad46553bd88",
   "notes": [
-    "AMMO TAX 31.22.16",
-    "- «Daxil olmuş» qəpik düzəlişi: hər depozit ödənişi AYRICA yuvarlanıb toplanırdı → qəpik yuxarı sürüşürdü (Təqdim 502 920,01 ikən Daxil olmuş 502 920,06 görünürdü). İndi xam toplanır, SONDA bir dəfə yuvarlanır → Daxil olmuş = Təqdim = 502 920,01",
-    "- Determinist yoxlama: 90 525,60153 ƏDV ÷ 0,18 = 502 920,0085 → 502 920,01 (təqdim ilə eyni)",
-    "- 31.22.15-in 0 dərəcə sertifikatları (Əlavə 8) + Əlavə 4 maddəsi də daxildir"
+    "AMMO TAX 31.22.20",
+    "- Əlavə 1: əvvəlki aylarda ödənilib əvəzləşdirilməyən qaimələr YALNIZ son 3 ay üzrə, ƏDV-si tam ödənib və heç bir bəyannamədə əvəzləşdirilməyibsə (≥ 1 ₼) əlavə olunur (31.22.19-da 18 ayın qəpik qalıqları da düşürdü → 143 min). 3 aydan köhnələr yalnız «yoxlayın» qeydində göstərilir",
+    "- «Doldur» — Əlavə 3 «Daxil olmuş məbləğ» sütunu artıq e-taxes-ə yazılır (əvvəl sütun başlığı ayrı cədvəldə olduğu üçün tanınmırdı → 305 ƏDV və 326 «Büdcəyə ödənilməlidir» 0 çıxırdı)",
+    "- «Doldur» — debitor: 307.1 rəqəmləri artıq səhvən 307-1.1 / 307-1.2 (01.01.2020-yə olan borclar) sətirlərinə yazılmır (xəta bundan idi)",
+    "- «Doldur» — Əlavə 1 (308, əvəzləşdirmə üçün e-qaimələr) e-taxes-ə avtomatik yazılır: sətir kodu → seriya/nömrə (portal VÖEN, tarix, məbləği özü tapır) → ödənilmiş məbləğ → Yadda saxla; artıq olan qaimə təkrar yazılmır",
+    "- Əlavə 1: əvvəlki aylarda ƏDV depozitindən ödənilib, heç bir bəyannamədə əvəzləşdirilməyən qaimələr də bu aya əlavə olunur (məs. Gömrük Komitəsi 3 qaimə, 27,00 ₼) — qeyddə ayrıca göstərilir",
+    "- Qəpik: ödənilmiş ƏDV e-taxes kimi hesablanır (ödənilmiş məbləğ × 18%), ödənilmiş məbləğ depozitdən faktiki ödənən ƏDV-yə görə seçilir (məs. İNTERŞİN: ödənib 129,59 → 719,94 / 129,59)",
+    "- Yoxlama (BIOTECHFUEL, noyabr 2026): 308 = 137 508,07 / 24 751,47; 305 ƏDV 90 525,60; 326 = 65 774,13"
   ],
   "date": "2026-12-18",
-  "page": "https://github.com/Memmed91/ammo-suite-update/releases",
-  "setup": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.22.16/AMMO-TAX-Setup-31.22.16.exe",
-  "sha256": "8cd04524409ec35d3fc42b4cee45f329b9e0ffd727c2d58b77ae00361d3216d6"
+  "page": "https://github.com/Memmed91/ammo-suite-update/releases"
 }
