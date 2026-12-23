@@ -10,5 +10,7 @@
     "- Təhlükəsizlik: tanış kompüterdə 1–2 dəfə səhv yığılan parol üçün «şübhəli hadisə» pəncərəsi çıxmır; bloklanma, 3+ cəhd və tanınmayan kompüter xəbərdarlığı qalır (31.22.24)"
   ],
   "date": "2026-12-23",
-  "page": "https://github.com/Memmed91/ammo-suite-update/releases"
+  "page": "https://github.com/Memmed91/ammo-suite-update/releases",
+  "setup": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.22.29/AMMO-TAX-Setup-31.22.29.exe",
+  "sha256": "d6e4774d46eedaa471eaded02bf740412800ecf5de21977271f23ced6f98a526"
 }
