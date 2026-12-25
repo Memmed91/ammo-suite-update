@@ -1,16 +1,18 @@
 {
-  "version": "31.22.29",
-  "asar": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.22.29/app.asar",
-  "asarSha256": "01fb78a4dff080a95ce280a9dba9adedf19b688eb8f049c44bc5637d6a2d352f",
+  "version": "31.22.33",
+  "asar": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.22.33/app.asar",
+  "asarSha256": "3f190337215ea82fcb769eb6403e0051af7488b0d606eefac54f90a4df8a0b2b",
   "notes": [
-    "AMMO TAX 31.22.29",
-    "- «Hazırla» artıq sonsuza qədər fırlanmır: e-taxes səhifəsi iş ortasında yenilənsə, hesablama özü yenidən başlayır; portal cavab vermirsə — 1 dəqiqəyə aydın xəta",
-    "- ƏDV bəyannaməsi: hazırlıq dəfələrlə sürətləndi (paralel oxuma, təsdiqlənmiş sənədlər yaddaşda)",
-    "- Bəyannamələr: açıq qaralama siyahıdan silinəndə yenidən yaranırdı — düzəldildi (31.22.24)",
-    "- Təhlükəsizlik: tanış kompüterdə 1–2 dəfə səhv yığılan parol üçün «şübhəli hadisə» pəncərəsi çıxmır; bloklanma, 3+ cəhd və tanınmayan kompüter xəbərdarlığı qalır (31.22.24)"
+    "AMMO TAX 31.22.33 — Mənfəət vergisi bəyannaməsi: audit səviyyəli hesablama (DVX 2026 doldurma qaydası)",
+    "• Məzənnə fərqi: müsbət 214, mənfi 219.3 (gəlirdən çıxılır), valyuta qalığının yenidən qiymətləndirilməsi, bankın MultiCurrency fərqi",
+    "• Bank: borc/kredit müqaviləsi ilə daxil olan pul gəlir sayılmır, konvertasiya komissiyası 221.13, depozit faizi 212.2, gediş-gəliş 221.15, yalnız bəyannamə ilinin əməliyyatları",
+    "• İcarə və faiz ikiqat sayılmır (qaimə/bank + ÖMV); bank olmayan şəxsə faiz ÖMV-də yoxdursa xəbərdarlıq",
+    "• Mal qalığı mal kodu üzrə (221.4 = əvvəlinə + alış − son qalıq), kassa satışı mallar üzrə Excel, inventar Excel",
+    "• Ezamiyyə: əmrlə hesablanmış (Excel), normadan artıq hissə çıxılmır",
+    "• Amortizasiya AMMO-dakı Əmlak vergisi bəyannaməsindən",
+    "• Audit yoxlaması bölməsi (✓/⚠/✖) + Excel vərəqləri",
+    "• Doldur qoruması: e-taxes-dəki bəyannamənin ili/VÖEN-i fərqlidirsə doldurmur"
   ],
-  "date": "2026-12-23",
-  "page": "https://github.com/Memmed91/ammo-suite-update/releases",
-  "setup": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.22.29/AMMO-TAX-Setup-31.22.29.exe",
-  "sha256": "d6e4774d46eedaa471eaded02bf740412800ecf5de21977271f23ced6f98a526"
+  "date": "2026-12-25",
+  "page": "https://github.com/Memmed91/ammo-suite-update/releases"
 }
