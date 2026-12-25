@@ -1,15 +1,15 @@
 {
-  "version": "31.22.34",
-  "asar": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.22.34/app.asar",
-  "asarSha256": "66878e25784acf56ec636bf04615ff3226f5755ff1b50d2a894a5209679419ff",
+  "version": "31.22.38",
+  "asar": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.22.38/app.asar",
+  "asarSha256": "54442a315fcddd55057dd83f1a421d8735ff58545a7631bb7ff991e6797fbff5",
   "notes": [
-    "AMMO TAX 31.22.34 — Mənfəət: «Doldur» qoruması təkmilləşdirildi",
-    "• e-taxes-də açılmış bəyannamənin ili AMMO-dakından fərqlidirsə — doldurmur, «İl fərqlidir — yalnız test üçün doldur» deyə soruşur (göndərməmək xəbərdarlığı ilə)",
-    "• VÖEN fərqlidirsə — heç vaxt doldurmur",
-    "• Gömrük kabinetinə giriş yoxdursa audit yoxlamasında risk göstərilir (idxal mayaya düşmür)"
+    "AMMO TAX 31.22.38 — Mənfəət vergisi bəyannaməsi, Əlavə 1:",
+    "- Büdcə ilə hesablaşmalar (2.2.1.3 / 1.4.1) şəxsi hesab vərəqəsindəki rəsmi qalıqla (əsas borc, sanksiya, faiz, artıq ödəmə) tutuşdurulur; fərq izahı ilə «əvvəlki illərin düzəlişi» kimi",
+    "- ƏDV depozit hesabının ilin sonuna qalığı pul vəsaitlərinə (1.5) daxil edilir",
+    "- Faiz və maliyyə sanksiyası xərcə salınmır (xəbərdarlıq)",
+    "- Excel-də yeni vərəq: «Büdcə borcu (ŞHV)»",
+    "- 31.22.35–37 düzəlişləri daxildir (ƏDV-siz gəlir/xərc, gömrük invoys dəyəri, gediş-gəliş 221.6, Əlavə 1 tam, mənfi qalıq yoxdur)"
   ],
   "date": "2026-12-25",
-  "page": "https://github.com/Memmed91/ammo-suite-update/releases",
-  "setup": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.22.34/AMMO-TAX-Setup-31.22.34.exe",
-  "sha256": "295564d7aa88053dacc61719a1c69ff37ebb02c4da3985eac5b53eed7e078af9"
+  "page": "https://github.com/Memmed91/ammo-suite-update/releases"
 }
