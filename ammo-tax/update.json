@@ -1,19 +1,13 @@
 {
-  "version": "31.22.39",
-  "asar": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.22.39/app.asar",
-  "asarSha256": "d0b58666b610109b8f1664f04e7e56adc65b2a39460b197c34299d79c7383da5",
+  "version": "31.22.41",
+  "asar": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.22.41/app.asar",
+  "asarSha256": "ae09e03f023599dd5accc9373a6f89c8d179ae5ee2bc9d8b14ae5cd3f08b386b",
   "notes": [
-    "AMMO TAX 31.22.39 — Mənfəət vergisi bəyannaməsi və Malların hərəkəti (auditdə tapılan səhvlər düzəldildi):",
-    "- Qaimə məbləğləri e-taxes kimi 4 rəqəmlə toplanır, yalnız bəyannamə sətrində yuvarlaqlaşdırılır — qəpik fərqi yoxdur",
-    "- Alış qaimələrindəki yol vergisi və aksiz əvəzləşmir — xərcə (mayaya) daxil edilir",
-    "- Gömrük yığımı (47-ci qrafa, kod 01) iki dəfə sayılırdı — düzəldildi (Malların hərəkəti və Mənfəət)",
-    "- Gömrük e-xidmət haqqına DGK-nın e-qaiməsi varsa ikinci dəfə xərcə yazılmır",
-    "- Tək mallı GB-də invoys dəyəri «təxmini» göstərilmir",
-    "- Əlavə 1: ödəniş edilməyən xarici təchizatçının invoysu başqa təchizatçıya verilmiş avansla əvəzləşdirilmir; 804-ü hələ olmayan rübün daxilolmaları bankdan; Excel-də cəm sətirləri",
-    "- Bank: daxilolmada qarşı tərəf düzgün göstərilir"
+    "AMMO TAX 31.22.41 — Elektron qaimələr (Excel):",
+    "- «Ləğvdən imtina edildi» və «Düzəlişdən imtina edildi» statuslu qaimələr qüvvədədir — susmaya görə seçilir (əvvəl seçilmədiyi üçün siyahıda e-taxes-in rəsmi siyahısından az qaimə çıxırdı)",
+    "- Sətir ƏDV-si 4 rəqəmlə; hər qaimənin sətirlərinin ƏDV cəmi qaimənin e-taxes-dəki ƏDV məbləğinə bərabərdir — il üzrə cəm rəsmi siyahı ilə qəpiyinə qədər eynidir",
+    "- 31.22.39 düzəlişləri daxildir"
   ],
   "date": "2026-12-25",
-  "page": "https://github.com/Memmed91/ammo-suite-update/releases",
-  "setup": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.22.39/AMMO-TAX-Setup-31.22.39.exe",
-  "sha256": "f3ac2142a9e11145dc2ba4091eec5565999b6891143b275ce4dc128ab380b87f"
+  "page": "https://github.com/Memmed91/ammo-suite-update/releases"
 }
