@@ -1,15 +1,10 @@
 {
-  "version": "31.22.41",
-  "asar": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.22.41/app.asar",
-  "asarSha256": "ae09e03f023599dd5accc9373a6f89c8d179ae5ee2bc9d8b14ae5cd3f08b386b",
+  "version": "31.22.42",
+  "asar": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.22.42/app.asar",
+  "asarSha256": "6cae1ef5fddb4fbdfc50592308c803a73ea1125c50598a5be904f7354494249c",
   "notes": [
-    "AMMO TAX 31.22.41 — Elektron qaimələr (Excel):",
-    "- «Ləğvdən imtina edildi» və «Düzəlişdən imtina edildi» statuslu qaimələr qüvvədədir — susmaya görə seçilir (əvvəl seçilmədiyi üçün siyahıda e-taxes-in rəsmi siyahısından az qaimə çıxırdı)",
-    "- Sətir ƏDV-si 4 rəqəmlə; hər qaimənin sətirlərinin ƏDV cəmi qaimənin e-taxes-dəki ƏDV məbləğinə bərabərdir — il üzrə cəm rəsmi siyahı ilə qəpiyinə qədər eynidir",
-    "- 31.22.39 düzəlişləri daxildir"
+    "Elektron qaimələr: daxili «Yoxlama» vərəqi — hər qaimənin sətirləri e-taxes cəmi ilə qəpiyinə qədər tutuşdurulur, yüklənməyən sətirlər təkrar yüklənir, seçilməyən statuslar göstərilir."
   ],
   "date": "2026-12-25",
-  "page": "https://github.com/Memmed91/ammo-suite-update/releases",
-  "setup": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.22.41/AMMO-TAX-Setup-31.22.41.exe",
-  "sha256": "882f95ef7473c67956836a67a2ba5a77692228403d6e0ce58ff2e0d8f7c62ebe"
+  "page": "https://github.com/Memmed91/ammo-suite-update/releases"
 }
