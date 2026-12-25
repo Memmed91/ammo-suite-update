@@ -14,5 +14,7 @@
     "• Doldur qoruması: e-taxes-dəki bəyannamənin ili/VÖEN-i fərqlidirsə doldurmur"
   ],
   "date": "2026-12-25",
-  "page": "https://github.com/Memmed91/ammo-suite-update/releases"
+  "page": "https://github.com/Memmed91/ammo-suite-update/releases",
+  "setup": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.22.33/AMMO-TAX-Setup-31.22.33.exe",
+  "sha256": "c370dcd14c463e2bf8d30ce20646b8472f2db8be99d1acff3888ffc661e92436"
 }
