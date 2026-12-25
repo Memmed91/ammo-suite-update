@@ -9,5 +9,7 @@
     "- 31.22.39 düzəlişləri daxildir"
   ],
   "date": "2026-12-25",
-  "page": "https://github.com/Memmed91/ammo-suite-update/releases"
+  "page": "https://github.com/Memmed91/ammo-suite-update/releases",
+  "setup": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.22.41/AMMO-TAX-Setup-31.22.41.exe",
+  "sha256": "882f95ef7473c67956836a67a2ba5a77692228403d6e0ce58ff2e0d8f7c62ebe"
 }
