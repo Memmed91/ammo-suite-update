@@ -1,17 +1,17 @@
 {
-  "version": "31.22.38",
-  "asar": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.22.38/app.asar",
-  "asarSha256": "54442a315fcddd55057dd83f1a421d8735ff58545a7631bb7ff991e6797fbff5",
+  "version": "31.22.39",
+  "asar": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.22.39/app.asar",
+  "asarSha256": "d0b58666b610109b8f1664f04e7e56adc65b2a39460b197c34299d79c7383da5",
   "notes": [
-    "AMMO TAX 31.22.38 — Mənfəət vergisi bəyannaməsi, Əlavə 1:",
-    "- Büdcə ilə hesablaşmalar (2.2.1.3 / 1.4.1) şəxsi hesab vərəqəsindəki rəsmi qalıqla (əsas borc, sanksiya, faiz, artıq ödəmə) tutuşdurulur; fərq izahı ilə «əvvəlki illərin düzəlişi» kimi",
-    "- ƏDV depozit hesabının ilin sonuna qalığı pul vəsaitlərinə (1.5) daxil edilir",
-    "- Faiz və maliyyə sanksiyası xərcə salınmır (xəbərdarlıq)",
-    "- Excel-də yeni vərəq: «Büdcə borcu (ŞHV)»",
-    "- 31.22.35–37 düzəlişləri daxildir (ƏDV-siz gəlir/xərc, gömrük invoys dəyəri, gediş-gəliş 221.6, Əlavə 1 tam, mənfi qalıq yoxdur)"
+    "AMMO TAX 31.22.39 — Mənfəət vergisi bəyannaməsi və Malların hərəkəti (auditdə tapılan səhvlər düzəldildi):",
+    "- Qaimə məbləğləri e-taxes kimi 4 rəqəmlə toplanır, yalnız bəyannamə sətrində yuvarlaqlaşdırılır — qəpik fərqi yoxdur",
+    "- Alış qaimələrindəki yol vergisi və aksiz əvəzləşmir — xərcə (mayaya) daxil edilir",
+    "- Gömrük yığımı (47-ci qrafa, kod 01) iki dəfə sayılırdı — düzəldildi (Malların hərəkəti və Mənfəət)",
+    "- Gömrük e-xidmət haqqına DGK-nın e-qaiməsi varsa ikinci dəfə xərcə yazılmır",
+    "- Tək mallı GB-də invoys dəyəri «təxmini» göstərilmir",
+    "- Əlavə 1: ödəniş edilməyən xarici təchizatçının invoysu başqa təchizatçıya verilmiş avansla əvəzləşdirilmir; 804-ü hələ olmayan rübün daxilolmaları bankdan; Excel-də cəm sətirləri",
+    "- Bank: daxilolmada qarşı tərəf düzgün göstərilir"
   ],
   "date": "2026-12-25",
-  "page": "https://github.com/Memmed91/ammo-suite-update/releases",
-  "setup": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.22.38/AMMO-TAX-Setup-31.22.38.exe",
-  "sha256": "c0eb01f2e6cb88eb4f336932d71ba46420b935cd9749ef8566d873a71f69526d"
+  "page": "https://github.com/Memmed91/ammo-suite-update/releases"
 }
