@@ -6,5 +6,7 @@
     "Elektron qaimələr: daxili «Yoxlama» vərəqi — hər qaimənin sətirləri e-taxes cəmi ilə qəpiyinə qədər tutuşdurulur, yüklənməyən sətirlər təkrar yüklənir, seçilməyən statuslar göstərilir."
   ],
   "date": "2026-12-25",
-  "page": "https://github.com/Memmed91/ammo-suite-update/releases"
+  "page": "https://github.com/Memmed91/ammo-suite-update/releases",
+  "setup": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.22.42/AMMO-TAX-Setup-31.22.42.exe",
+  "sha256": "0d004cb27c796437b53d9c8ec940445e3cd0bcc8b1c16053a3a1b4aaeda0d9e5"
 }
