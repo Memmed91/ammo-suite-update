@@ -1,20 +1,13 @@
 {
-  "version": "31.22.33",
-  "asar": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.22.33/app.asar",
-  "asarSha256": "3f190337215ea82fcb769eb6403e0051af7488b0d606eefac54f90a4df8a0b2b",
+  "version": "31.22.34",
+  "asar": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.22.34/app.asar",
+  "asarSha256": "66878e25784acf56ec636bf04615ff3226f5755ff1b50d2a894a5209679419ff",
   "notes": [
-    "AMMO TAX 31.22.33 — Mənfəət vergisi bəyannaməsi: audit səviyyəli hesablama (DVX 2026 doldurma qaydası)",
-    "• Məzənnə fərqi: müsbət 214, mənfi 219.3 (gəlirdən çıxılır), valyuta qalığının yenidən qiymətləndirilməsi, bankın MultiCurrency fərqi",
-    "• Bank: borc/kredit müqaviləsi ilə daxil olan pul gəlir sayılmır, konvertasiya komissiyası 221.13, depozit faizi 212.2, gediş-gəliş 221.15, yalnız bəyannamə ilinin əməliyyatları",
-    "• İcarə və faiz ikiqat sayılmır (qaimə/bank + ÖMV); bank olmayan şəxsə faiz ÖMV-də yoxdursa xəbərdarlıq",
-    "• Mal qalığı mal kodu üzrə (221.4 = əvvəlinə + alış − son qalıq), kassa satışı mallar üzrə Excel, inventar Excel",
-    "• Ezamiyyə: əmrlə hesablanmış (Excel), normadan artıq hissə çıxılmır",
-    "• Amortizasiya AMMO-dakı Əmlak vergisi bəyannaməsindən",
-    "• Audit yoxlaması bölməsi (✓/⚠/✖) + Excel vərəqləri",
-    "• Doldur qoruması: e-taxes-dəki bəyannamənin ili/VÖEN-i fərqlidirsə doldurmur"
+    "AMMO TAX 31.22.34 — Mənfəət: «Doldur» qoruması təkmilləşdirildi",
+    "• e-taxes-də açılmış bəyannamənin ili AMMO-dakından fərqlidirsə — doldurmur, «İl fərqlidir — yalnız test üçün doldur» deyə soruşur (göndərməmək xəbərdarlığı ilə)",
+    "• VÖEN fərqlidirsə — heç vaxt doldurmur",
+    "• Gömrük kabinetinə giriş yoxdursa audit yoxlamasında risk göstərilir (idxal mayaya düşmür)"
   ],
   "date": "2026-12-25",
-  "page": "https://github.com/Memmed91/ammo-suite-update/releases",
-  "setup": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.22.33/AMMO-TAX-Setup-31.22.33.exe",
-  "sha256": "c370dcd14c463e2bf8d30ce20646b8472f2db8be99d1acff3888ffc661e92436"
+  "page": "https://github.com/Memmed91/ammo-suite-update/releases"
 }
