@@ -11,5 +11,7 @@
     "- 31.22.35–37 düzəlişləri daxildir (ƏDV-siz gəlir/xərc, gömrük invoys dəyəri, gediş-gəliş 221.6, Əlavə 1 tam, mənfi qalıq yoxdur)"
   ],
   "date": "2026-12-25",
-  "page": "https://github.com/Memmed91/ammo-suite-update/releases"
+  "page": "https://github.com/Memmed91/ammo-suite-update/releases",
+  "setup": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.22.38/AMMO-TAX-Setup-31.22.38.exe",
+  "sha256": "c0eb01f2e6cb88eb4f336932d71ba46420b935cd9749ef8566d873a71f69526d"
 }
