@@ -9,5 +9,7 @@
     "• Gömrük kabinetinə giriş yoxdursa audit yoxlamasında risk göstərilir (idxal mayaya düşmür)"
   ],
   "date": "2026-12-25",
-  "page": "https://github.com/Memmed91/ammo-suite-update/releases"
+  "page": "https://github.com/Memmed91/ammo-suite-update/releases",
+  "setup": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.22.34/AMMO-TAX-Setup-31.22.34.exe",
+  "sha256": "295564d7aa88053dacc61719a1c69ff37ebb02c4da3985eac5b53eed7e078af9"
 }
