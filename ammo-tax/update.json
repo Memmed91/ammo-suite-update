@@ -13,5 +13,7 @@
     "- Bank: daxilolmada qarşı tərəf düzgün göstərilir"
   ],
   "date": "2026-12-25",
-  "page": "https://github.com/Memmed91/ammo-suite-update/releases"
+  "page": "https://github.com/Memmed91/ammo-suite-update/releases",
+  "setup": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.22.39/AMMO-TAX-Setup-31.22.39.exe",
+  "sha256": "f3ac2142a9e11145dc2ba4091eec5565999b6891143b275ce4dc128ab380b87f"
 }
