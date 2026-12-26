@@ -1,12 +1,11 @@
 {
-  "version": "31.22.42",
-  "asar": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.22.42/app.asar",
-  "asarSha256": "6cae1ef5fddb4fbdfc50592308c803a73ea1125c50598a5be904f7354494249c",
+  "version": "31.22.45",
+  "asar": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.22.45/app.asar",
+  "asarSha256": "25068eb07ba5bb38b8fc62d8b4a84c69d9da878bdceb85b84228470ea2d21bbb",
   "notes": [
-    "Elektron qaimələr: daxili «Yoxlama» vərəqi — hər qaimənin sətirləri e-taxes cəmi ilə qəpiyinə qədər tutuşdurulur, yüklənməyən sətirlər təkrar yüklənir, seçilməyən statuslar göstərilir."
+    "Bank çıxarışları: universal oxuyucu (.xlsx, .xls, .ods, .csv, PDF) — gündəlik yekun sətirləri, gün sonu qalıqları, storno, öz hesablar arası, POS daxilolmaları; açılış + mədaxil − məxaric = son qalıq yoxlaması.",
+    "Əlavə məlumat: «Fayl əlavə et» — Excel, PDF, Word, şəkil (OCR), təsdiqdən əvvəl yoxlama cədvəli."
   ],
-  "date": "2026-12-25",
-  "page": "https://github.com/Memmed91/ammo-suite-update/releases",
-  "setup": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.22.42/AMMO-TAX-Setup-31.22.42.exe",
-  "sha256": "0d004cb27c796437b53d9c8ec940445e3cd0bcc8b1c16053a3a1b4aaeda0d9e5"
+  "date": "2026-12-26",
+  "page": "https://github.com/Memmed91/ammo-suite-update/releases"
 }
