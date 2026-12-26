@@ -1,12 +1,10 @@
 {
-  "version": "31.22.50",
-  "asar": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.22.50/app.asar",
-  "asarSha256": "e603cf695d16667ffd980cfadad9cacb1ba9f2c688134d4275d08d498cb7aa1b",
+  "version": "31.22.51",
+  "asar": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.22.51/app.asar",
+  "asarSha256": "5ba2d8ab962f399abbb434f0d956402551e24bec57bc4bc45476070f796c9933",
   "notes": [
-    "Mənfəət bəyannaməsi, Əlavə 1 — kassa: fiziki şəxsə icarə (ÖMV bəyannaməsi ödənişi təsdiqləyir) bankdan ödənməyibsə, vergi tutulandan sonrakı məbləğ kassadan nağd ödənilmiş sayılır — nağd xərcin bu hissəsi «sənədsiz» (təhtəl şəxslərin borcu) kimi göstərilmir, icarə öhdəliyi bağlanır."
+    "Mənfəət bəyannaməsi, Əlavə 1 — ÖMV bəyannaməsindən tutulan vergi bir dəfə götürülür: əvvəl ana sətirlər (məs. 1607 → 1607.1 → 1607.1.2), «1611 Cəmi» və «1613 Büdcəyə ödənilməli» də toplanırdı və eyni vergi 5 dəfə sayılırdı; indi 1613 (və ya 1611 − 1612) götürülür. Fiziki şəxsə icarə öhdəliyi və büdcə ilə hesablaşmalar düzgün bağlanır."
   ],
   "date": "2026-12-26",
-  "page": "https://github.com/Memmed91/ammo-suite-update/releases",
-  "setup": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.22.50/AMMO-TAX-Setup-31.22.50.exe",
-  "sha256": "c8ba4d128c9c671fe3781830f03ad5cc22651e8a61961f898d110526a50d5164"
+  "page": "https://github.com/Memmed91/ammo-suite-update/releases"
 }
