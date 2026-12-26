@@ -7,5 +7,7 @@
     "Əlavə məlumat: «Fayl əlavə et» — Excel, PDF, Word, şəkil (OCR), təsdiqdən əvvəl yoxlama cədvəli."
   ],
   "date": "2026-12-26",
-  "page": "https://github.com/Memmed91/ammo-suite-update/releases"
+  "page": "https://github.com/Memmed91/ammo-suite-update/releases",
+  "setup": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.22.45/AMMO-TAX-Setup-31.22.45.exe",
+  "sha256": "42b33fd5f7f75fac2c4031cf933d5e462bd83d13035a486fcd7fa2c90e232ad1"
 }
