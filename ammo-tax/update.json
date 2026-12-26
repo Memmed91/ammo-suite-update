@@ -1,12 +1,10 @@
 {
-  "version": "31.22.47",
-  "asar": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.22.47/app.asar",
-  "asarSha256": "02468146dd9db5b0540c5e5077a255b0783885342358d38c87e7feba18b11a6c",
+  "version": "31.22.48",
+  "asar": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.22.48/app.asar",
+  "asarSha256": "ceacab42f1e0a545e14ce7ddb12b05f9946e85e06276d7d4083a1eb7fd4ad700",
   "notes": [
-    "Kassa (NKA) hesabatları: Z-hesabat / dövri hesabat şəkildən dəqiq oxunur — əyri foto avtomatik düzəldilir, kenardakı zəbil nəzərə alınmır, nağd / nağdsız (POS) / kredit, qaytarmalar, dövr tarixləri; nağd + nağdsız = ümumi = dövriyyə yoxlaması; kassa dövrü ili tam əhatə etməyəndə xəbərdarlıq."
+    "Mənfəət bəyannaməsi — VM 106.1.20 tam avtomat: mikro sahibkarlıq subyekti, orta aylıq muzdlu işçi sayı ≥ 3 (vahid bəyannamələrin aylıq işçi sayları cəmi ÷ 12) və MDSS borcu yoxdursa (şəxsi hesab vərəqəsindən yoxlanılır) mənfəətin 75%-i Əlavə 5-in 35-ci sətrinə yazılır; 238 = Əlavə 5-in 42-ci sətri (cəmi), 219.4 = Əlavə 5-in 29-cu sətri; Əlavə 5 e-taxes-də də doldurulur. Xidmət fəaliyyətində kassa / POS gəliri 200.2-yə yazılır; tullantı daşınması / utilizasiyası xidməti 221.15-ə; təchizatçının qaytardığı artıq ödəniş gəlir sayılmır; Excel xülasəsində 240.x il adları düzəldi."
   ],
   "date": "2026-12-26",
-  "page": "https://github.com/Memmed91/ammo-suite-update/releases",
-  "setup": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.22.47/AMMO-TAX-Setup-31.22.47.exe",
-  "sha256": "ca09ebcc7c4d7d84e95e093cbaac071e49be2e8d958358902a0031e1fdbe4749"
+  "page": "https://github.com/Memmed91/ammo-suite-update/releases"
 }
