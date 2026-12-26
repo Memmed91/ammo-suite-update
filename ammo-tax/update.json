@@ -1,12 +1,10 @@
 {
-  "version": "31.22.48",
-  "asar": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.22.48/app.asar",
-  "asarSha256": "ceacab42f1e0a545e14ce7ddb12b05f9946e85e06276d7d4083a1eb7fd4ad700",
+  "version": "31.22.49",
+  "asar": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.22.49/app.asar",
+  "asarSha256": "790f75c7a945cc6ab239d184fe063b0d99d1ce509fb16c4ab38ec632790f464c",
   "notes": [
-    "Mənfəət bəyannaməsi — VM 106.1.20 tam avtomat: mikro sahibkarlıq subyekti, orta aylıq muzdlu işçi sayı ≥ 3 (vahid bəyannamələrin aylıq işçi sayları cəmi ÷ 12) və MDSS borcu yoxdursa (şəxsi hesab vərəqəsindən yoxlanılır) mənfəətin 75%-i Əlavə 5-in 35-ci sətrinə yazılır; 238 = Əlavə 5-in 42-ci sətri (cəmi), 219.4 = Əlavə 5-in 29-cu sətri; Əlavə 5 e-taxes-də də doldurulur. Xidmət fəaliyyətində kassa / POS gəliri 200.2-yə yazılır; tullantı daşınması / utilizasiyası xidməti 221.15-ə; təchizatçının qaytardığı artıq ödəniş gəlir sayılmır; Excel xülasəsində 240.x il adları düzəldi."
+    "Mənfəət bəyannaməsi — qaimə və bank təsnifatı dəqiqləşdi: «AZƏRSUN» (salfet, sabun) artıq «Azərsu» (221.10 su) sayılmır — materiala (221.3) düşür; xidmət şirkətində (klinika və s.) alınan mallar satış malı (221.4) yox, material (221.3) sayılır; xidmət qaiməsindəki «Nəqliyyat xərci» sətri 229.1-ə; bankın bonus / keşbek ödənişi 217 «Digər gəlirlər»ə; təchizatçının qaytardığı artıq ödəniş alıcı avansı yox, təchizatçı ilə hesablaşma kimi; Dövlət Məşğulluq Agentliyinə işsizlik sığortası ödənişi sosial ödəniş qrupuna; alış qaimələrinin ümumi cəmi ilə xərc sətirlərinin cəmi tutuşdurulur (yuvarlaqlaşdırma izahı ilə)."
   ],
   "date": "2026-12-26",
-  "page": "https://github.com/Memmed91/ammo-suite-update/releases",
-  "setup": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.22.48/AMMO-TAX-Setup-31.22.48.exe",
-  "sha256": "3e95683256a0288d2df3d5d63830b6d7ffce165d9b92525b739f1b8546dfacc2"
+  "page": "https://github.com/Memmed91/ammo-suite-update/releases"
 }
