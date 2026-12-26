@@ -1,12 +1,10 @@
 {
-  "version": "31.22.49",
-  "asar": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.22.49/app.asar",
-  "asarSha256": "790f75c7a945cc6ab239d184fe063b0d99d1ce509fb16c4ab38ec632790f464c",
+  "version": "31.22.50",
+  "asar": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.22.50/app.asar",
+  "asarSha256": "e603cf695d16667ffd980cfadad9cacb1ba9f2c688134d4275d08d498cb7aa1b",
   "notes": [
-    "Mənfəət bəyannaməsi — qaimə və bank təsnifatı dəqiqləşdi: «AZƏRSUN» (salfet, sabun) artıq «Azərsu» (221.10 su) sayılmır — materiala (221.3) düşür; xidmət şirkətində (klinika və s.) alınan mallar satış malı (221.4) yox, material (221.3) sayılır; xidmət qaiməsindəki «Nəqliyyat xərci» sətri 229.1-ə; bankın bonus / keşbek ödənişi 217 «Digər gəlirlər»ə; təchizatçının qaytardığı artıq ödəniş alıcı avansı yox, təchizatçı ilə hesablaşma kimi; Dövlət Məşğulluq Agentliyinə işsizlik sığortası ödənişi sosial ödəniş qrupuna; alış qaimələrinin ümumi cəmi ilə xərc sətirlərinin cəmi tutuşdurulur (yuvarlaqlaşdırma izahı ilə)."
+    "Mənfəət bəyannaməsi, Əlavə 1 — kassa: fiziki şəxsə icarə (ÖMV bəyannaməsi ödənişi təsdiqləyir) bankdan ödənməyibsə, vergi tutulandan sonrakı məbləğ kassadan nağd ödənilmiş sayılır — nağd xərcin bu hissəsi «sənədsiz» (təhtəl şəxslərin borcu) kimi göstərilmir, icarə öhdəliyi bağlanır."
   ],
   "date": "2026-12-26",
-  "page": "https://github.com/Memmed91/ammo-suite-update/releases",
-  "setup": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.22.49/AMMO-TAX-Setup-31.22.49.exe",
-  "sha256": "4ef2621899b0eb1158bec82a7adb323b9683ef0f79c10958cf4be93bfdd7a2cc"
+  "page": "https://github.com/Memmed91/ammo-suite-update/releases"
 }
