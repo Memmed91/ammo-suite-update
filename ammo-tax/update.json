@@ -6,5 +6,7 @@
     "Mənfəət bəyannaməsi — VM 106.1.20 tam avtomat: mikro sahibkarlıq subyekti, orta aylıq muzdlu işçi sayı ≥ 3 (vahid bəyannamələrin aylıq işçi sayları cəmi ÷ 12) və MDSS borcu yoxdursa (şəxsi hesab vərəqəsindən yoxlanılır) mənfəətin 75%-i Əlavə 5-in 35-ci sətrinə yazılır; 238 = Əlavə 5-in 42-ci sətri (cəmi), 219.4 = Əlavə 5-in 29-cu sətri; Əlavə 5 e-taxes-də də doldurulur. Xidmət fəaliyyətində kassa / POS gəliri 200.2-yə yazılır; tullantı daşınması / utilizasiyası xidməti 221.15-ə; təchizatçının qaytardığı artıq ödəniş gəlir sayılmır; Excel xülasəsində 240.x il adları düzəldi."
   ],
   "date": "2026-12-26",
-  "page": "https://github.com/Memmed91/ammo-suite-update/releases"
+  "page": "https://github.com/Memmed91/ammo-suite-update/releases",
+  "setup": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.22.48/AMMO-TAX-Setup-31.22.48.exe",
+  "sha256": "3e95683256a0288d2df3d5d63830b6d7ffce165d9b92525b739f1b8546dfacc2"
 }
