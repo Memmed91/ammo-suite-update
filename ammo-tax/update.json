@@ -6,5 +6,7 @@
     "Kassa (NKA) hesabatları: Z-hesabat / dövri hesabat şəkildən dəqiq oxunur — əyri foto avtomatik düzəldilir, kenardakı zəbil nəzərə alınmır, nağd / nağdsız (POS) / kredit, qaytarmalar, dövr tarixləri; nağd + nağdsız = ümumi = dövriyyə yoxlaması; kassa dövrü ili tam əhatə etməyəndə xəbərdarlıq."
   ],
   "date": "2026-12-26",
-  "page": "https://github.com/Memmed91/ammo-suite-update/releases"
+  "page": "https://github.com/Memmed91/ammo-suite-update/releases",
+  "setup": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.22.47/AMMO-TAX-Setup-31.22.47.exe",
+  "sha256": "ca09ebcc7c4d7d84e95e093cbaac071e49be2e8d958358902a0031e1fdbe4749"
 }
