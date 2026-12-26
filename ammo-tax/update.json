@@ -1,13 +1,10 @@
 {
-  "version": "31.22.45",
-  "asar": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.22.45/app.asar",
-  "asarSha256": "25068eb07ba5bb38b8fc62d8b4a84c69d9da878bdceb85b84228470ea2d21bbb",
+  "version": "31.22.47",
+  "asar": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.22.47/app.asar",
+  "asarSha256": "02468146dd9db5b0540c5e5077a255b0783885342358d38c87e7feba18b11a6c",
   "notes": [
-    "Bank çıxarışları: universal oxuyucu (.xlsx, .xls, .ods, .csv, PDF) — gündəlik yekun sətirləri, gün sonu qalıqları, storno, öz hesablar arası, POS daxilolmaları; açılış + mədaxil − məxaric = son qalıq yoxlaması.",
-    "Əlavə məlumat: «Fayl əlavə et» — Excel, PDF, Word, şəkil (OCR), təsdiqdən əvvəl yoxlama cədvəli."
+    "Kassa (NKA) hesabatları: Z-hesabat / dövri hesabat şəkildən dəqiq oxunur — əyri foto avtomatik düzəldilir, kenardakı zəbil nəzərə alınmır, nağd / nağdsız (POS) / kredit, qaytarmalar, dövr tarixləri; nağd + nağdsız = ümumi = dövriyyə yoxlaması; kassa dövrü ili tam əhatə etməyəndə xəbərdarlıq."
   ],
   "date": "2026-12-26",
-  "page": "https://github.com/Memmed91/ammo-suite-update/releases",
-  "setup": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.22.45/AMMO-TAX-Setup-31.22.45.exe",
-  "sha256": "42b33fd5f7f75fac2c4031cf933d5e462bd83d13035a486fcd7fa2c90e232ad1"
+  "page": "https://github.com/Memmed91/ammo-suite-update/releases"
 }
