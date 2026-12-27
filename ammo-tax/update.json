@@ -6,5 +6,7 @@
     "Bank çıxarışı oxuyucusu: bir xanada iki valyuta olan qalıqlar (məs. «98.15 $ / 166.86 ₼») düzgün oxunur, «Yekun balans» son qalıq kimi tanınır, başlıqdakı dövriyyə əməliyyatlarla tutuşdurulur, valyuta adı ilə təyin olunur; eyni çıxarış yenidən seçiləndə köhnə oxunuş yenilənir; çıxarışın ili bəyannamənin ilindən fərqli olanda xəbərdarlıq. ÖMV vergisinin təkrar sayılması düzəldilib."
   ],
   "date": "2026-12-27",
-  "page": "https://github.com/Memmed91/ammo-suite-update/releases"
+  "page": "https://github.com/Memmed91/ammo-suite-update/releases",
+  "setup": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.22.52/AMMO-TAX-Setup-31.22.52.exe",
+  "sha256": "c830390bfdc365fab49a1f7018ac223aafd603152a673f3d59ed6957e3723581"
 }
