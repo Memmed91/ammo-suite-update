@@ -6,5 +6,7 @@
     "Məxfilik: proqram paketindən ilkin siyahılar çıxarıldı. Mövcud məlumatlar dəyişmir."
   ],
   "date": "2026-12-28",
-  "page": "https://github.com/Memmed91/ammo-suite-update/releases"
+  "page": "https://github.com/Memmed91/ammo-suite-update/releases",
+  "setup": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.22.53/AMMO-TAX-Setup-31.22.53.exe",
+  "sha256": "27b15be6a9cd61a2ae828b2763e3982ad9757ef007731c70104a625f4b5c93fd"
 }
