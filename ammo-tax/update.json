@@ -1,12 +1,10 @@
 {
-  "version": "31.22.52",
-  "asar": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.22.52/app.asar",
-  "asarSha256": "5c44a846368a2e395e8600c5c08d648279068266fb49c2a49cef6549e0b365cb",
+  "version": "31.22.53",
+  "asar": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.22.53/app.asar",
+  "asarSha256": "017868071c29b1d5523d40cf7052b40dc98362401ef0d10b5424cfa60d33e53f",
   "notes": [
-    "Bank çıxarışı oxuyucusu: bir xanada iki valyuta olan qalıqlar (məs. «98.15 $ / 166.86 ₼») düzgün oxunur, «Yekun balans» son qalıq kimi tanınır, başlıqdakı dövriyyə əməliyyatlarla tutuşdurulur, valyuta adı ilə təyin olunur; eyni çıxarış yenidən seçiləndə köhnə oxunuş yenilənir; çıxarışın ili bəyannamənin ilindən fərqli olanda xəbərdarlıq. ÖMV vergisinin təkrar sayılması düzəldilib."
+    "Məxfilik: proqram paketindən ilkin siyahılar çıxarıldı. Mövcud məlumatlar dəyişmir."
   ],
-  "date": "2026-12-27",
-  "page": "https://github.com/Memmed91/ammo-suite-update/releases",
-  "setup": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.22.52/AMMO-TAX-Setup-31.22.52.exe",
-  "sha256": "c830390bfdc365fab49a1f7018ac223aafd603152a673f3d59ed6957e3723581"
+  "date": "2026-12-28",
+  "page": "https://github.com/Memmed91/ammo-suite-update/releases"
 }
