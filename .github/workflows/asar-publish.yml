@@ -61,6 +61,30 @@ jobs:
           if [ -n "$EXP" ] && [ "$(printf '%s' "$EXP" | tr 'A-F' 'a-f')" != "$SHA" ]; then
             echo "SHA256 UYGUN DEYIL — feed deyisdirilmedi."; exit 1
           fi
+          # MƏXFİLİK QORUYUCUSU: paketdə sürücü/müştəri ilkin siyahısı varsa, avtomatik çıxarılır (real məlumat yalnız Firebase-dədir)
+          npx --yes @electron/asar@3.2.17 extract app.asar qoru
+          TEMIZ="$(python3 - <<'PY'
+          import json, os
+          d = 0
+          p = 'qoru/renderer/modules/hesabat-vaxti/seed.json'
+          if os.path.exists(p):
+              j = json.load(open(p, encoding='utf8'))
+              if j.get('rows'):
+                  j['rows'] = []; json.dump(j, open(p, 'w', encoding='utf8'), ensure_ascii=False, indent=2); d = 1
+          p = 'qoru/renderer/modules/surucu-gelir/seed-data.js'
+          if os.path.exists(p) and os.path.getsize(p) > 600:
+              open(p, 'w', encoding='utf8').write("window.SG_SEED={version:'v10-2026-10-12',files:[]};\n"); d = 1
+          print(d)
+          PY
+          )"
+          if [ "$TEMIZ" = "1" ]; then
+            echo "::warning::Paketde ilkin siyahi var idi - cixarildi."
+            npx --yes @electron/asar@3.2.17 pack qoru app.asar
+            SHA=$(sha256sum app.asar | cut -d' ' -f1)
+            gh release upload "$TAG" app.asar -R "$REPO" --clobber
+            [ -n "$EXP" ] && gh release edit "$TAG" -R "$REPO" --notes "$(printf '%s\n' "$BODY" | sed -E "s/[0-9a-fA-F]{64}/$SHA/")"
+          fi
+          rm -rf qoru
           if [ "$HAVE_PARTS" = "1" ]; then
             gh release upload "$TAG" app.asar -R "$REPO" --clobber
             for p in app.asar.part*; do gh release delete-asset "$TAG" "$p" -R "$REPO" -y || true; done
