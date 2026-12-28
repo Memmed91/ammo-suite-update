@@ -1,12 +1,10 @@
 {
-  "version": "31.22.53",
-  "asar": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.22.53/app.asar",
-  "asarSha256": "017868071c29b1d5523d40cf7052b40dc98362401ef0d10b5424cfa60d33e53f",
+  "version": "31.22.54",
+  "asar": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.22.54/app.asar",
+  "asarSha256": "377155352b2ca3c00e4388d5e7f5ea63092320e77d8f45a316c901e9cb5abc50",
   "notes": [
-    "Məxfilik: proqram paketindən ilkin siyahılar çıxarıldı. Mövcud məlumatlar dəyişmir."
+    "Məxfilik: bəyannamə şablonlarındakı nümunə vergi ödəyicisi məlumatları çıxarıldı. Hesablamalar dəyişmir."
   ],
   "date": "2026-12-28",
-  "page": "https://github.com/Memmed91/ammo-suite-update/releases",
-  "setup": "https://github.com/Memmed91/ammo-suite-update/releases/download/v31.22.53/AMMO-TAX-Setup-31.22.53.exe",
-  "sha256": "27b15be6a9cd61a2ae828b2763e3982ad9757ef007731c70104a625f4b5c93fd"
+  "page": "https://github.com/Memmed91/ammo-suite-update/releases"
 }
