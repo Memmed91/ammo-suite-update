@@ -1,0 +1,83 @@
+name: Mexfilik duzelisi 31.22.53
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: write
+concurrency:
+  group: ammo-tax-feed
+  cancel-in-progress: false
+jobs:
+  duzelt:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Paketi temizle, yoxla, yayimla
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          EXPECT: 017868071c29b1d5523d40cf7052b40dc98362401ef0d10b5424cfa60d33e53f
+          BASE: 5c44a846368a2e395e8600c5c08d648279068266fb49c2a49cef6549e0b365cb
+        run: |
+          set -euo pipefail
+          test "$(jq -r .version ammo-tax/update.json)" = "31.22.52"
+          cat > "$RUNNER_TEMP/p.py" <<'PY'
+          import json, os, re, sys, hashlib, zipfile
+          SEED = ("/* 31.22.53: ilkin məlumat paketə daxil edilmir; məlumat yalnız şirkətin öz Firebase bazasındadır. Versiya dəyişdirilməməlidir (mövcud baza yenidən qurulmasın). */\n"
+                  "window.SG_SEED={version:'v10-2026-10-12',files:[]};\n")
+          def rows(b):
+              d = json.loads(b.decode('utf8')); d['rows'] = []
+              return json.dumps(d, ensure_ascii=False, indent=2).encode('utf8')
+          def app(root):
+              j = lambda p: os.path.join(root, p)
+              open(j('renderer/modules/surucu-gelir/seed-data.js'), 'w', encoding='utf8').write(SEED)
+              p = j('renderer/modules/hesabat-vaxti/seed.json'); b = rows(open(p, 'rb').read()); open(p, 'wb').write(b)
+              def rx(f, pat, new):
+                  s = open(j(f), encoding='utf8', newline='').read(); s, n = re.subn(pat, lambda m: new, s); assert n == 1, (f, n)
+                  open(j(f), 'w', encoding='utf8', newline='').write(s)
+              rx('package.json', r'"31\.22\.52"', '"31.22.53"')
+              rx('renderer/modules/gomruk-pro/costs.js', r'\d{10}-85001', '1234567891-85001')
+              rx('renderer/vergi/pages/sened.js', r'(?<=məs\.:\\x0a)F/Ş\\x20.*?(?=,\\x20tel)', 'F/Ş\\x20Soyad\\x20Ad\\x20Ata\\x20adı,\\x20VÖEN\\x201234567892,\\x20ünvan:\\x20şəhər,\\x20küçə,\\x20ev')
+          def zips():
+              for f in ['AMMO_SUITE.zip', 'AMMO_Qurasdirma.zip', 'ammo-tax/AMMO_TAX (2).zip']:
+                  n = 0
+                  with zipfile.ZipFile(f) as i, zipfile.ZipFile(f + '.new', 'w', zipfile.ZIP_DEFLATED, compresslevel=9) as o:
+                      for x in i.infolist():
+                          b = i.read(x)
+                          if x.filename.endswith('modules/surucu-gelir/seed-data.js'): b = SEED.encode('utf8'); n += 1
+                          elif x.filename.endswith('modules/hesabat-vaxti/seed.json'): b = rows(b); n += 1
+                          x.compress_type = zipfile.ZIP_DEFLATED
+                          o.writestr(x, b)
+                  assert n == 2, (f, n)
+                  os.replace(f + '.new', f)
+              s = open('update.json', encoding='utf8').read()
+              h = hashlib.sha256(open('AMMO_SUITE.zip', 'rb').read()).hexdigest()
+              s, n = re.subn(r'("sha256":\s*")[0-9a-f]{64}', lambda m: m.group(1) + h, s); assert n == 1
+              open('update.json', 'w', encoding='utf8').write(s)
+          app(sys.argv[2]) if sys.argv[1] == 'app' else zips()
+          PY
+          W="$RUNNER_TEMP/w"; mkdir -p "$W"
+          gh release download v31.22.52 -R "$REPO" -p app.asar -D "$W"
+          echo "$BASE  $W/app.asar" | sha256sum -c
+          A="npx --yes @electron/asar@3.2.17"
+          $A extract "$W/app.asar" "$W/new"
+          python3 "$RUNNER_TEMP/p.py" app "$W/new"
+          mkdir -p "$W/out"
+          (cd "$W" && $A pack new out/app.asar)
+          echo "$EXPECT  $W/out/app.asar" | sha256sum -c
+          python3 "$RUNNER_TEMP/p.py" zip
+          [ "${DRY:-}" = "1" ] && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add AMMO_SUITE.zip AMMO_Qurasdirma.zip "ammo-tax/AMMO_TAX (2).zip" update.json
+          git commit -m "Mexfilik: paketlerden ilkin siyahilar cixarildi"
+          git push origin HEAD:main
+          printf '%s\n\nsha256: %s\n' "Məxfilik: proqram paketindən ilkin siyahılar çıxarıldı. Mövcud məlumatlar dəyişmir." "$EXPECT" > "$W/notes.md"
+          gh release create v31.22.53 "$W/out/app.asar" -R "$REPO" --target main --title "AMMO TAX 31.22.53" --notes-file "$W/notes.md" --latest
+          gh workflow run asar-publish.yml -R "$REPO" -f tag=v31.22.53
